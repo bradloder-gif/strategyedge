@@ -272,17 +272,34 @@
     transform: translateY(0);
   }
 
-  /* Respect the reader's motion preference: show revealed content immediately. */
+  /* Respect the reader's motion preference: nothing animates, slides, lifts or
+     loops. The blanket rule covers every transition and keyframe animation,
+     including the tw-animate-css animate-in/out utilities. The reveal and card
+     rules below then remove the motion those states rely on entirely. */
   @media (prefers-reduced-motion: reduce) {
-    .fade-up {
-      transition: none;
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
     }
 
+    .fade-up,
     html.js .fade-up,
     html.js .fade-up.visible {
       opacity: 1;
       transform: none;
       transition: none;
+    }
+
+    .btn-primary::before {
+      transition: none;
+    }
+
+    .card-hover:hover {
+      transform: none;
     }
   }
 }

@@ -64,9 +64,7 @@ export default function Contact() {
       setHoney("");
     } catch (error) {
       console.error("Error submitting enquiry:", error);
-      setErrorMsg(
-        `Sorry — your message couldn't be sent. Please email ${CONTACT_EMAIL} directly.`
-      );
+      setErrorMsg("Sorry — your message couldn't be sent. Please email");
     } finally {
       setSending(false);
     }
@@ -422,6 +420,7 @@ export default function Contact() {
 
                 {errorMsg && (
                   <p
+                    id="contact-error"
                     role="alert"
                     style={{
                       fontFamily: "'Barlow', sans-serif",
@@ -430,13 +429,21 @@ export default function Contact() {
                       lineHeight: 1.6,
                     }}
                   >
-                    {errorMsg}
+                    {errorMsg}{" "}
+                    <a
+                      href={`mailto:${CONTACT_EMAIL}`}
+                      style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: "2px" }}
+                    >
+                      {CONTACT_EMAIL}
+                    </a>{" "}
+                    directly.
                   </p>
                 )}
 
                 <button
                   type="submit"
                   disabled={sending}
+                  aria-describedby={errorMsg ? "contact-error" : undefined}
                   className="btn-primary w-full justify-center"
                   style={{ marginTop: "0.5rem", opacity: sending ? 0.6 : 1 }}
                 >

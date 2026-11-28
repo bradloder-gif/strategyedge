@@ -271,4 +271,18 @@
     opacity: 1;
     transform: translateY(0);
   }
+
+  /* Respect the reader's motion preference: show revealed content immediately. */
+  @media (prefers-reduced-motion: reduce) {
+    .fade-up {
+      transition: none;
+    }
+
+    html.js .fade-up,
+    html.js .fade-up.visible {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
 }

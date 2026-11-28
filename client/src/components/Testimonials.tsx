@@ -4,7 +4,6 @@
    ============================================================ */
 
 import { useEffect, useRef } from "react";
-import { Star } from "lucide-react";
 
 function RevealEl({ children, delay = 0, className = "" }: { children: React.ReactNode; delay?: number; className?: string }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -142,18 +141,6 @@ export default function Testimonials() {
                   if (outcomeEl) outcomeEl.style.color = "oklch(0.62 0.13 258)";
                 }}
               >
-                {/* Stars */}
-                <div className="flex gap-1 mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <Star
-                      key={i}
-                      size={16}
-                      fill="oklch(0.62 0.13 258)"
-                      color="oklch(0.62 0.13 258)"
-                    />
-                  ))}
-                </div>
-
                 {/* Quote */}
                 <p
                   data-quote

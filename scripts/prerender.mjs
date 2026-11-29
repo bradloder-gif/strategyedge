@@ -1,22 +1,87 @@
 /**
- * Injects the server-rendered app markup into the built index.html so
- * crawlers, AI engines and no-JS visitors get the page copy without
- * executing any JavaScript. Runs after `vite build --ssr`.
+ * Injects the server-rendered app markup into the built HTML for every page, so
+ * crawlers, AI engines and no-JS visitors get the real copy without executing
+ * JavaScript. Service landing pages are written to their own directories with
+ * their own title, description, canonical and structured data.
  */
 import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
 const root = process.cwd();
-const indexPath = path.join(root, "dist", "public", "index.html");
+const publicDir = path.join(root, "dist", "public");
+const indexPath = path.join(publicDir, "index.html");
 const ssrEntry = path.join(root, "dist", "ssr", "entry-server.js");
 
 const { render } = await import(pathToFileURL(ssrEntry).href);
-const markup = render("/");
 
-if (!markup || markup.length < 1000) {
-  throw new Error(`Prerender produced suspiciously little markup (${markup?.length ?? 0} chars)`);
+const SITE = "https://strategyedge.com.au";
+const AREA_SERVED = [
+  { "@type": "City", name: "Sydney" },
+  { "@type": "State", name: "New South Wales" },
+  { "@type": "Country", name: "Australia" },
+];
+
+function breadcrumb(name, url) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+      { "@type": "ListItem", position: 2, name, item: url },
+    ],
+  };
 }
+
+const pages = [
+  { path: "/", out: "index.html" },
+  {
+    path: "/interim-executive-advisory",
+    out: "interim-executive-advisory/index.html",
+    title: "Interim Executive & COO Advisory | StrategyEdge",
+    description:
+      "Interim COO, strategy and transformation leadership for organisations in transition. Experienced operating leadership in Sydney and across Australia, from a short diagnostic to a full turnaround.",
+    canonical: `${SITE}/interim-executive-advisory/`,
+    schema: [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": `${SITE}/interim-executive-advisory/#service`,
+        name: "Interim Executive Advisory",
+        serviceType: "Interim executive and operating leadership",
+        description:
+          "Interim COO, CSO and MD-level leadership for organisations in transition, working alongside the existing executive team.",
+        provider: { "@id": `${SITE}/#organization` },
+        areaServed: AREA_SERVED,
+        url: `${SITE}/interim-executive-advisory/`,
+      },
+      breadcrumb("Interim Executive Advisory", `${SITE}/interim-executive-advisory/`),
+    ],
+  },
+  {
+    path: "/mergers-acquisitions",
+    out: "mergers-acquisitions/index.html",
+    title: "M&A Advisory & Integration | StrategyEdge",
+    description:
+      "Target screening, commercial due diligence and post-acquisition integration for corporate and private equity acquirers. 50+ transactions and 40+ market reviews delivered.",
+    canonical: `${SITE}/mergers-acquisitions/`,
+    schema: [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": `${SITE}/mergers-acquisitions/#service`,
+        name: "M&A Advisory and Integration",
+        serviceType: "Mergers and acquisitions advisory",
+        description:
+          "Target screening, commercial due diligence, deal support and post-acquisition integration for corporate and private equity acquirers.",
+        provider: { "@id": `${SITE}/#organization` },
+        areaServed: AREA_SERVED,
+        url: `${SITE}/mergers-acquisitions/`,
+      },
+      breadcrumb("M&A Advisory & Integration", `${SITE}/mergers-acquisitions/`),
+    ],
+  },
+];
 
 const template = fs.readFileSync(indexPath, "utf-8");
 const marker = '<div id="root"></div>';
@@ -25,10 +90,39 @@ if (!template.includes(marker)) {
   throw new Error(`Could not find ${marker} in ${indexPath}`);
 }
 
-fs.writeFileSync(indexPath, template.replace(marker, `<div id="root">${markup}</div>`), "utf-8");
+function applyHead(html, page) {
+  if (!page.title) return html;
 
-const headings = (markup.match(/<h[1-3][\s>]/g) || []).length;
-const text = markup.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
-console.log(
-  `prerendered ${markup.length.toLocaleString()} chars, ${headings} headings, ${text.length.toLocaleString()} chars of text into index.html`
-);
+  let out = html;
+  out = out.replace(/<title>[^<]*<\/title>/, () => `<title>${page.title}</title>`);
+  out = out.replace(/(<meta name="description" content=")[^"]*(")/, (_m, a, b) => `${a}${page.description}${b}`);
+  out = out.replace(/(<link rel="canonical" href=")[^"]*(")/, (_m, a, b) => `${a}${page.canonical}${b}`);
+  out = out.replace(/(<meta property="og:title" content=")[^"]*(")/, (_m, a, b) => `${a}${page.title}${b}`);
+  out = out.replace(/(<meta property="og:description" content=")[^"]*(")/, (_m, a, b) => `${a}${page.description}${b}`);
+  out = out.replace(/(<meta property="og:url" content=")[^"]*(")/, (_m, a, b) => `${a}${page.canonical}${b}`);
+  out = out.replace(/(<meta name="twitter:title" content=")[^"]*(")/, (_m, a, b) => `${a}${page.title}${b}`);
+  out = out.replace(/(<meta name="twitter:description" content=")[^"]*(")/, (_m, a, b) => `${a}${page.description}${b}`);
+
+  const jsonLd = `    <script type="application/ld+json">\n    ${JSON.stringify(page.schema, null, 2)}\n    </script>\n  `;
+  return out.replace("</head>", () => `${jsonLd}</head>`);
+}
+
+for (const page of pages) {
+  const markup = render(page.path);
+
+  if (!markup || markup.length < 1000) {
+    throw new Error(`Prerender produced suspiciously little markup for ${page.path} (${markup?.length ?? 0} chars)`);
+  }
+
+  const html = applyHead(template.replace(marker, () => `<div id="root">${markup}</div>`), page);
+  const outPath = path.join(publicDir, page.out);
+
+  fs.mkdirSync(path.dirname(outPath), { recursive: true });
+  fs.writeFileSync(outPath, html, "utf-8");
+
+  const headings = (markup.match(/<h[1-3][\s>]/g) || []).length;
+  const text = markup.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  console.log(
+    `prerendered ${page.out}: ${markup.length.toLocaleString()} chars, ${headings} headings, ${text.length.toLocaleString()} chars of text`
+  );
+}

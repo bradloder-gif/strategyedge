@@ -29,6 +29,9 @@ export default function Navbar() {
     const el = document.querySelector(href);
     if (el) {
       el.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else {
+      // Those sections live on the home page.
+      window.location.assign(`/${href}`);
     }
   };
 
@@ -46,7 +49,15 @@ export default function Navbar() {
           {/* Logo */}
           <a
             href="#"
-            onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}
+            onClick={(e) => {
+              e.preventDefault();
+              // On a service page the logo goes home; on the home page it returns to the top.
+              if (window.location.pathname === "/") {
+                window.scrollTo({ top: 0, behavior: "smooth" });
+              } else {
+                window.location.assign("/");
+              }
+            }}
             className="flex items-center gap-0 group"
           >
             <span

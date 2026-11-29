@@ -7,7 +7,17 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   const scrollTo = (href: string) => {
-    document.querySelector(href)?.scrollIntoView({ behavior: "smooth" });
+    if (href.startsWith("/")) {
+      window.location.assign(href);
+      return;
+    }
+    const el = document.querySelector(href);
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth" });
+    } else {
+      // Section anchors live on the home page.
+      window.location.assign(`/${href}`);
+    }
   };
 
   return (
@@ -83,6 +93,8 @@ export default function Footer() {
               {[
                 { label: "About", href: "#about" },
                 { label: "Services", href: "#services" },
+                { label: "Interim Advisory", href: "/interim-executive-advisory/" },
+                { label: "M&A Advisory", href: "/mergers-acquisitions/" },
                 { label: "Profile", href: "#profile" },
                 { label: "Clients", href: "#clients" },
                 { label: "Contact", href: "#contact" },

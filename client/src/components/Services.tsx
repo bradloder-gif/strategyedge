@@ -4,11 +4,18 @@
    ============================================================ */
 
 import { useEffect, useRef } from "react";
-import { BarChart2, Search, GitMerge, Zap, Globe, Shield } from "lucide-react";
+import { BarChart2, Search, GitMerge, Zap, Globe, Shield, ArrowRight } from "lucide-react";
 
 const TEXTURE_BG = "/images/services-texture.jpg"; // dark navy texture
 
-const services = [
+type Service = {
+  icon: typeof BarChart2;
+  title: string;
+  body: string;
+  link?: { label: string; href: string };
+};
+
+const services: Service[] = [
   {
     icon: BarChart2,
     title: "Corporate Strategy",
@@ -18,6 +25,7 @@ const services = [
     icon: GitMerge,
     title: "Mergers & Acquisitions",
     body: "End-to-end M&A support including target identification, due diligence, deal structuring, and post-acquisition integration. 40+ transactions delivered.",
+    link: { label: "M&A advisory & integration", href: "/mergers-acquisitions/" },
   },
   {
     icon: Search,
@@ -38,6 +46,7 @@ const services = [
     icon: Shield,
     title: "Interim Executive Advisory",
     body: "Providing experienced interim executive leadership and advisory support at COO, CSO, and MD level during periods of transition or accelerated change.",
+    link: { label: "Interim executive advisory", href: "/interim-executive-advisory/" },
   },
 ];
 
@@ -172,6 +181,24 @@ export default function Services() {
                 >
                   {service.body}
                 </p>
+                {service.link && (
+                  <a
+                    href={service.link.href}
+                    className="inline-flex items-center gap-1.5 mt-4"
+                    style={{
+                      fontFamily: "'Barlow Condensed', sans-serif",
+                      fontSize: "0.72rem",
+                      fontWeight: 600,
+                      letterSpacing: "0.14em",
+                      textTransform: "uppercase",
+                      color: "oklch(0.72 0.13 258)",
+                      textDecoration: "none",
+                    }}
+                  >
+                    {service.link.label}
+                    <ArrowRight size={13} />
+                  </a>
+                )}
               </div>
             </RevealCard>
           ))}

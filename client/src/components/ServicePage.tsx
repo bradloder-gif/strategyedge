@@ -138,12 +138,12 @@ export default function ServicePage({
               <span aria-hidden="true" style={{ color: "rgba(255,255,255,0.3)" }}>
                 /
               </span>
-              <span style={{ color: "oklch(0.72 0.13 258)" }}>{eyebrow}</span>
+              <span style={{ color: "var(--accent-blue-bright)" }}>{eyebrow}</span>
             </nav>
 
             <div className="flex items-center gap-3 mb-5">
               <div className="w-8 h-px" style={{ backgroundColor: "oklch(0.62 0.13 258)" }} />
-              <span style={{ ...labelStyle, color: "oklch(0.72 0.13 258)" }}>{eyebrow}</span>
+              <span style={{ ...labelStyle, color: "var(--accent-blue-bright)" }}>{eyebrow}</span>
             </div>
 
             <h1

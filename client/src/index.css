@@ -1,9 +1,14 @@
 /* ============================================================
    STRATEGYEDGE — Executive Edge Design System
    Design Philosophy: Contemporary Executive Consulting
-   Colours: Navy #1A2B5E (authority), Blue #3A6BC4 (accent),
-            Off-white #F8F7F4 (warmth), Dark #111827 (text)
+   Colours (OKLCH is the source of truth; hex is approximate):
+     navy                  oklch(0.245 0.072 264)  ~#0E1E42  authority
+     accent-blue           oklch(0.52 0.14 258)    ~#3067B8  accent
+     accent-blue-bright    oklch(0.72 0.13 258)              accent on navy
+     offwhite              oklch(0.975 0.006 85)   ~#F9F6F2  warmth
+     foreground            oklch(0.14 0.02 264)    ~#060911  text
    Typography: Playfair Display (display) / Barlow (UI/body)
+               / Barlow Condensed (labels)
    ============================================================ */
 
 @import "tailwindcss";
@@ -55,8 +60,8 @@
   --color-navy-light: oklch(0.32 0.08 264);
   --color-accent-blue: oklch(0.52 0.14 258);
   --color-accent-blue-light: oklch(0.62 0.13 258);
+  --color-accent-blue-bright: var(--accent-blue-bright);
   --color-offwhite: oklch(0.975 0.006 85);
-  --color-gold: oklch(0.72 0.12 75);
 }
 
 :root {
@@ -74,6 +79,7 @@
   --muted: oklch(0.945 0.008 264);
   --muted-foreground: oklch(0.48 0.04 264);
   --accent: oklch(0.52 0.14 258);
+  --accent-blue-bright: oklch(0.72 0.13 258);
   --accent-foreground: oklch(0.98 0 0);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.985 0 0);

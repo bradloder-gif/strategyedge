@@ -137,7 +137,7 @@ export default function Clients() {
                     fontSize: "0.8rem",
                     letterSpacing: "0.12em",
                     textTransform: "uppercase",
-                    color: activeSector === industry.sector ? "oklch(0.72 0.13 258)" : "oklch(0.52 0.14 258)",
+                    color: activeSector === industry.sector ? "var(--accent-blue-bright)" : "oklch(0.52 0.14 258)",
                     transition: "color 0.3s",
                   }}
                 >

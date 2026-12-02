@@ -126,7 +126,7 @@ export default function Contact() {
                   fontSize: "0.7rem",
                   fontWeight: 600,
                   textTransform: "uppercase",
-                  color: "oklch(0.72 0.13 258)",
+                  color: "var(--accent-blue-bright)",
                 }}
               >
                 Get in Touch
@@ -464,7 +464,7 @@ export default function Contact() {
                   By sending this enquiry you agree to our{" "}
                   <a
                     href="#privacy"
-                    style={{ color: "oklch(0.72 0.13 258)", textDecoration: "underline" }}
+                    style={{ color: "var(--accent-blue-bright)", textDecoration: "underline" }}
                   >
                     privacy statement
                   </a>

@@ -52,7 +52,7 @@ export default function Hero() {
             <div className="w-8 h-px" style={{ backgroundColor: "oklch(0.62 0.13 258)" }} />
             <span
               className="section-label"
-              style={{ color: "oklch(0.72 0.13 258)", fontFamily: "'Barlow Condensed', sans-serif", letterSpacing: "0.2em", fontSize: "0.7rem" }}
+              style={{ color: "var(--accent-blue-bright)", fontFamily: "'Barlow Condensed', sans-serif", letterSpacing: "0.2em", fontSize: "0.7rem" }}
             >
               Consulting · Advisory
             </span>
@@ -73,7 +73,7 @@ export default function Hero() {
           >
             High-Impact Strategy
             <br />
-            <em style={{ color: "oklch(0.72 0.13 258)", fontStyle: "italic" }}>Delivering Real Value.</em>
+            <em style={{ color: "var(--accent-blue-bright)", fontStyle: "italic" }}>Delivering Real Value.</em>
           </motion.h1>
 
           {/* Subheadline */}

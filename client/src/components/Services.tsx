@@ -108,7 +108,7 @@ export default function Services() {
               <div className="w-8 h-px" style={{ backgroundColor: "oklch(0.62 0.13 258)" }} />
               <span
                 className="section-label"
-                style={{ color: "oklch(0.72 0.13 258)", fontFamily: "'Barlow Condensed', sans-serif", letterSpacing: "0.2em", fontSize: "0.7rem" }}
+                style={{ color: "var(--accent-blue-bright)", fontFamily: "'Barlow Condensed', sans-serif", letterSpacing: "0.2em", fontSize: "0.7rem" }}
               >
                 What We Do
               </span>
@@ -191,7 +191,7 @@ export default function Services() {
                       fontWeight: 600,
                       letterSpacing: "0.14em",
                       textTransform: "uppercase",
-                      color: "oklch(0.72 0.13 258)",
+                      color: "var(--accent-blue-bright)",
                       textDecoration: "none",
                     }}
                   >

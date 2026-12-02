@@ -73,7 +73,7 @@ export default function Testimonials() {
                 fontSize: "0.7rem",
                 fontWeight: 600,
                 textTransform: "uppercase",
-                color: "oklch(0.72 0.13 258)",
+                color: "var(--accent-blue-bright)",
               }}
             >
               Client Outcomes

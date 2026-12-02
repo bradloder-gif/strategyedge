@@ -105,7 +105,7 @@ export default function Services() {
         <div ref={headingRef} className="fade-up mb-14 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
           <div className="max-w-xl">
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-8 h-px" style={{ backgroundColor: "oklch(0.62 0.13 258)" }} />
+              <div className="w-8 h-px" style={{ backgroundColor: "var(--accent-blue-light)" }} />
               <span
                 className="section-label"
                 style={{ color: "var(--accent-blue-bright)", fontFamily: "'Barlow Condensed', sans-serif", letterSpacing: "0.2em", fontSize: "0.7rem" }}
@@ -152,7 +152,7 @@ export default function Services() {
                 <div className="flex items-start gap-4 mb-4">
                   <div
                     className="w-9 h-9 flex items-center justify-center flex-shrink-0 mt-0.5"
-                    style={{ backgroundColor: "oklch(0.52 0.14 258)" }}
+                    style={{ backgroundColor: "var(--accent-blue)" }}
                   >
                     <service.icon size={17} color="white" />
                   </div>

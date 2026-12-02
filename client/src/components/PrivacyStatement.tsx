@@ -22,7 +22,7 @@ const headingStyle: React.CSSProperties = {
   fontWeight: 600,
   letterSpacing: "0.14em",
   textTransform: "uppercase",
-  color: "oklch(0.52 0.14 258)",
+  color: "var(--accent-blue)",
   marginBottom: "0.35rem",
 };
 
@@ -39,7 +39,7 @@ export default function PrivacyStatement() {
       <div className="container">
         <div className="max-w-3xl">
           <div className="flex items-center gap-3 mb-4">
-            <div className="w-8 h-px" style={{ backgroundColor: "oklch(0.62 0.13 258)" }} />
+            <div className="w-8 h-px" style={{ backgroundColor: "var(--accent-blue-light)" }} />
             <span
               style={{
                 fontFamily: "'Barlow Condensed', sans-serif",
@@ -47,7 +47,7 @@ export default function PrivacyStatement() {
                 fontSize: "0.7rem",
                 fontWeight: 600,
                 textTransform: "uppercase",
-                color: "oklch(0.52 0.14 258)",
+                color: "var(--accent-blue)",
               }}
             >
               Privacy Statement
@@ -97,7 +97,7 @@ export default function PrivacyStatement() {
             it, or ask a question about this statement by emailing{" "}
             <a
               href={`mailto:${CONTACT_EMAIL}`}
-              style={{ color: "oklch(0.52 0.14 258)", textDecoration: "underline" }}
+              style={{ color: "var(--accent-blue)", textDecoration: "underline" }}
             >
               {CONTACT_EMAIL}
             </a>

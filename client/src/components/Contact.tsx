@@ -118,7 +118,7 @@ export default function Contact() {
           {/* Left: CTA copy */}
           <RevealEl>
             <div className="flex items-center gap-3 mb-5">
-              <div className="w-8 h-px" style={{ backgroundColor: "oklch(0.62 0.13 258)" }} />
+              <div className="w-8 h-px" style={{ backgroundColor: "var(--accent-blue-light)" }} />
               <span
                 style={{
                   fontFamily: "'Barlow Condensed', sans-serif",
@@ -166,7 +166,7 @@ export default function Contact() {
               >
                 <div
                   className="w-10 h-10 flex items-center justify-center flex-shrink-0"
-                  style={{ backgroundColor: "oklch(0.52 0.14 258)" }}
+                  style={{ backgroundColor: "var(--accent-blue)" }}
                 >
                   <Mail size={16} color="white" />
                 </div>
@@ -191,7 +191,7 @@ export default function Contact() {
               >
                 <div
                   className="w-10 h-10 flex items-center justify-center flex-shrink-0"
-                  style={{ backgroundColor: "oklch(0.52 0.14 258)" }}
+                  style={{ backgroundColor: "var(--accent-blue)" }}
                 >
                   <Phone size={16} color="white" />
                 </div>
@@ -218,7 +218,7 @@ export default function Contact() {
               >
                 <div
                   className="w-10 h-10 flex items-center justify-center flex-shrink-0"
-                  style={{ backgroundColor: "oklch(0.52 0.14 258)" }}
+                  style={{ backgroundColor: "var(--accent-blue)" }}
                 >
                   <Linkedin size={16} color="white" />
                 </div>
@@ -288,7 +288,7 @@ export default function Contact() {
               >
                 <div
                   className="w-14 h-14 flex items-center justify-center mb-6"
-                  style={{ backgroundColor: "oklch(0.52 0.14 258)" }}
+                  style={{ backgroundColor: "var(--accent-blue)" }}
                 >
                   <ArrowRight size={24} color="white" />
                 </div>
@@ -352,7 +352,7 @@ export default function Contact() {
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       style={inputStyle}
-                      onFocus={(e) => (e.target.style.borderColor = "oklch(0.62 0.13 258)")}
+                      onFocus={(e) => (e.target.style.borderColor = "var(--accent-blue-light)")}
                       onBlur={(e) => (e.target.style.borderColor = "rgba(255,255,255,0.2)")}
                     />
                   </div>
@@ -368,7 +368,7 @@ export default function Contact() {
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       style={inputStyle}
-                      onFocus={(e) => (e.target.style.borderColor = "oklch(0.62 0.13 258)")}
+                      onFocus={(e) => (e.target.style.borderColor = "var(--accent-blue-light)")}
                       onBlur={(e) => (e.target.style.borderColor = "rgba(255,255,255,0.2)")}
                     />
                   </div>
@@ -385,7 +385,7 @@ export default function Contact() {
                     value={formData.organisation}
                     onChange={(e) => setFormData({ ...formData, organisation: e.target.value })}
                     style={inputStyle}
-                    onFocus={(e) => (e.target.style.borderColor = "oklch(0.62 0.13 258)")}
+                    onFocus={(e) => (e.target.style.borderColor = "var(--accent-blue-light)")}
                     onBlur={(e) => (e.target.style.borderColor = "rgba(255,255,255,0.2)")}
                   />
                 </div>
@@ -401,7 +401,7 @@ export default function Contact() {
                     value={formData.message}
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     style={{ ...inputStyle, resize: "vertical" }}
-                    onFocus={(e) => (e.target.style.borderColor = "oklch(0.62 0.13 258)")}
+                    onFocus={(e) => (e.target.style.borderColor = "var(--accent-blue-light)")}
                     onBlur={(e) => (e.target.style.borderColor = "rgba(255,255,255,0.2)")}
                   />
                 </div>

@@ -49,7 +49,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="flex items-center gap-3 mb-6"
           >
-            <div className="w-8 h-px" style={{ backgroundColor: "oklch(0.62 0.13 258)" }} />
+            <div className="w-8 h-px" style={{ backgroundColor: "var(--accent-blue-light)" }} />
             <span
               className="section-label"
               style={{ color: "var(--accent-blue-bright)", fontFamily: "'Barlow Condensed', sans-serif", letterSpacing: "0.2em", fontSize: "0.7rem" }}

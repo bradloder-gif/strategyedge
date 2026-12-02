@@ -40,7 +40,7 @@ export default function Profile() {
 
   const boxStyle = (boxId: string) => ({
     backgroundColor: hoveredBox === boxId ? "oklch(0.245 0.072 264)" : "white",
-    borderTop: `3px solid ${hoveredBox === boxId ? "oklch(0.62 0.13 258)" : "oklch(0.52 0.14 258)"}`,
+    borderTop: `3px solid ${hoveredBox === boxId ? "var(--accent-blue-light)" : "var(--accent-blue)"}`,
     boxShadow: hoveredBox === boxId ? "0 12px 32px rgba(26,43,94,0.2)" : "0 2px 12px rgba(26,43,94,0.06)",
   });
 
@@ -66,18 +66,18 @@ export default function Profile() {
               <div className="relative mb-8" style={{ maxWidth: "140px" }}>
                 <div className="absolute -top-3 -left-3 w-full h-full" style={{ backgroundColor: "oklch(0.245 0.072 264)", zIndex: 0 }} />
                 <img src={BRAD_PHOTO} alt="Brad Loder" className="relative z-10 object-cover" style={{ aspectRatio: "3/4", objectPosition: "center top", width: "130px" }} />
-                <div className="absolute bottom-0 right-0 w-6 h-6 z-20" style={{ backgroundColor: "oklch(0.52 0.14 258)" }} />
+                <div className="absolute bottom-0 right-0 w-6 h-6 z-20" style={{ backgroundColor: "var(--accent-blue)" }} />
               </div>
 
               {/* Name and Title */}
               <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: "1.5rem", fontWeight: 700, color: "oklch(0.245 0.072 264)", marginBottom: "0.25rem" }}>Brad Loder</h3>
-              <p style={{ fontFamily: "'Barlow Condensed', sans-serif", fontSize: "0.8rem", fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", color: "oklch(0.52 0.14 258)", marginBottom: "1.5rem" }}>Management Consultant / MD</p>
+              <p style={{ fontFamily: "'Barlow Condensed', sans-serif", fontSize: "0.8rem", fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", color: "var(--accent-blue)", marginBottom: "1.5rem" }}>Management Consultant / MD</p>
 
               {/* Three Supporting Points */}
               <div className="space-y-4">
                 {supportingPoints.map((point) => (
                   <div key={point} className="flex gap-3">
-                    <div className="w-1 flex-shrink-0 mt-1" style={{ backgroundColor: "oklch(0.52 0.14 258)", minHeight: "1rem" }} />
+                    <div className="w-1 flex-shrink-0 mt-1" style={{ backgroundColor: "var(--accent-blue)", minHeight: "1rem" }} />
                     <p style={{ fontFamily: "'Barlow', sans-serif", fontSize: "0.875rem", fontWeight: 400, color: "oklch(0.38 0.03 264)", lineHeight: 1.65 }}>{point}</p>
                   </div>
                 ))}
@@ -89,15 +89,15 @@ export default function Profile() {
           <div className="lg:col-span-3 space-y-10">
             {/* Consulting Background Section */}
             <RevealEl delay={100}>
-              <div className="p-8" style={{ backgroundColor: "oklch(0.975 0.006 85)", borderLeft: "4px solid oklch(0.52 0.14 258)" }}>
+              <div className="p-8" style={{ backgroundColor: "oklch(0.975 0.006 85)", borderLeft: "4px solid var(--accent-blue)" }}>
                 <div className="flex items-center gap-3 mb-5">
-                  <Briefcase size={18} style={{ color: "oklch(0.52 0.14 258)" }} />
+                  <Briefcase size={18} style={{ color: "var(--accent-blue)" }} />
                   <h4 style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700, fontSize: "0.85rem", letterSpacing: "0.12em", textTransform: "uppercase", color: "oklch(0.245 0.072 264)" }}>Consulting Background</h4>
                 </div>
                 <ul className="space-y-3">
                   {consultingBackground.map((item, i) => (
                     <li key={i} className="flex gap-3">
-                      <span className="flex-shrink-0 mt-2 w-1.5 h-1.5 rounded-full" style={{ backgroundColor: "oklch(0.52 0.14 258)" }} />
+                      <span className="flex-shrink-0 mt-2 w-1.5 h-1.5 rounded-full" style={{ backgroundColor: "var(--accent-blue)" }} />
                       <p style={{ fontFamily: "'Barlow', sans-serif", fontSize: "0.9rem", fontWeight: 300, color: "oklch(0.38 0.03 264)", lineHeight: 1.7 }}>{item}</p>
                     </li>
                   ))}
@@ -111,24 +111,24 @@ export default function Profile() {
               <RevealEl delay={150}>
                 <div className="p-6 h-full transition-all duration-300 cursor-pointer" style={boxStyle("current")} onMouseEnter={() => setHoveredBox("current")} onMouseLeave={() => setHoveredBox(null)}>
                   <div className="flex items-center gap-3 mb-4">
-                    <Building2 size={16} color={textColor("current", "oklch(0.52 0.14 258)", "rgba(255,255,255,0.7)")} />
-                    <h4 style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700, fontSize: "0.78rem", letterSpacing: "0.14em", textTransform: "uppercase", color: textColor("current", "oklch(0.52 0.14 258)", "rgba(255,255,255,0.7)"), transition: "color 0.3s" }}>Current Positions</h4>
+                    <Building2 size={16} color={textColor("current", "var(--accent-blue)", "rgba(255,255,255,0.7)")} />
+                    <h4 style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700, fontSize: "0.78rem", letterSpacing: "0.14em", textTransform: "uppercase", color: textColor("current", "var(--accent-blue)", "rgba(255,255,255,0.7)"), transition: "color 0.3s" }}>Current Positions</h4>
                   </div>
                   <ul className="space-y-2">
                     {currentPositions.map((pos, i) => (
                       <li key={i} className="flex gap-2">
-                        <span className="flex-shrink-0 mt-1 w-1 h-1 rounded-full" style={{ backgroundColor: textColor("current", "oklch(0.52 0.14 258)", "rgba(255,255,255,0.7)"), marginTop: "0.4rem" }} />
+                        <span className="flex-shrink-0 mt-1 w-1 h-1 rounded-full" style={{ backgroundColor: textColor("current", "var(--accent-blue)", "rgba(255,255,255,0.7)"), marginTop: "0.4rem" }} />
                         <p style={{ fontFamily: "'Barlow', sans-serif", fontSize: "0.85rem", fontWeight: 300, color: textColor("current", "oklch(0.38 0.03 264)", "rgba(255,255,255,0.85)"), transition: "color 0.3s", lineHeight: 1.5 }}>{pos}</p>
                       </li>
                     ))}
                   </ul>
                   {priorConsulting.length > 0 && (
                     <>
-                      <h5 style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 600, fontSize: "0.7rem", letterSpacing: "0.1em", textTransform: "uppercase", color: textColor("current", "oklch(0.52 0.14 258)", "rgba(255,255,255,0.7)"), marginTop: "1rem", marginBottom: "0.5rem", transition: "color 0.3s" }}>Prior Consulting</h5>
+                      <h5 style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 600, fontSize: "0.7rem", letterSpacing: "0.1em", textTransform: "uppercase", color: textColor("current", "var(--accent-blue)", "rgba(255,255,255,0.7)"), marginTop: "1rem", marginBottom: "0.5rem", transition: "color 0.3s" }}>Prior Consulting</h5>
                       <ul className="space-y-2">
                         {priorConsulting.map((pos, i) => (
                           <li key={i} className="flex gap-2">
-                            <span className="flex-shrink-0 mt-1 w-1 h-1 rounded-full" style={{ backgroundColor: textColor("current", "oklch(0.52 0.14 258)", "rgba(255,255,255,0.7)"), marginTop: "0.4rem" }} />
+                            <span className="flex-shrink-0 mt-1 w-1 h-1 rounded-full" style={{ backgroundColor: textColor("current", "var(--accent-blue)", "rgba(255,255,255,0.7)"), marginTop: "0.4rem" }} />
                             <p style={{ fontFamily: "'Barlow', sans-serif", fontSize: "0.85rem", fontWeight: 300, color: textColor("current", "oklch(0.38 0.03 264)", "rgba(255,255,255,0.85)"), transition: "color 0.3s", lineHeight: 1.5 }}>{pos}</p>
                           </li>
                         ))}
@@ -142,13 +142,13 @@ export default function Profile() {
               <RevealEl delay={200}>
                 <div className="p-6 h-full transition-all duration-300 cursor-pointer" style={boxStyle("industry")} onMouseEnter={() => setHoveredBox("industry")} onMouseLeave={() => setHoveredBox(null)}>
                   <div className="flex items-center gap-3 mb-4">
-                    <Building2 size={16} color={textColor("industry", "oklch(0.52 0.14 258)", "rgba(255,255,255,0.7)")} />
-                    <h4 style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700, fontSize: "0.78rem", letterSpacing: "0.14em", textTransform: "uppercase", color: textColor("industry", "oklch(0.52 0.14 258)", "rgba(255,255,255,0.7)"), transition: "color 0.3s" }}>Industry Experience</h4>
+                    <Building2 size={16} color={textColor("industry", "var(--accent-blue)", "rgba(255,255,255,0.7)")} />
+                    <h4 style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700, fontSize: "0.78rem", letterSpacing: "0.14em", textTransform: "uppercase", color: textColor("industry", "var(--accent-blue)", "rgba(255,255,255,0.7)"), transition: "color 0.3s" }}>Industry Experience</h4>
                   </div>
                   <ul className="space-y-2">
                     {industryExperience.map((exp, i) => (
                       <li key={i} className="flex gap-2">
-                        <span className="flex-shrink-0 mt-1 w-1 h-1 rounded-full" style={{ backgroundColor: textColor("industry", "oklch(0.52 0.14 258)", "rgba(255,255,255,0.7)"), marginTop: "0.4rem" }} />
+                        <span className="flex-shrink-0 mt-1 w-1 h-1 rounded-full" style={{ backgroundColor: textColor("industry", "var(--accent-blue)", "rgba(255,255,255,0.7)"), marginTop: "0.4rem" }} />
                         <p style={{ fontFamily: "'Barlow', sans-serif", fontSize: "0.85rem", fontWeight: 300, color: textColor("industry", "oklch(0.38 0.03 264)", "rgba(255,255,255,0.85)"), transition: "color 0.3s", lineHeight: 1.5 }}>{exp}</p>
                       </li>
                     ))}
@@ -160,13 +160,13 @@ export default function Profile() {
               <RevealEl delay={250}>
                 <div className="p-6 h-full transition-all duration-300 cursor-pointer" style={boxStyle("board")} onMouseEnter={() => setHoveredBox("board")} onMouseLeave={() => setHoveredBox(null)}>
                   <div className="flex items-center gap-3 mb-4">
-                    <Award size={16} color={textColor("board", "oklch(0.52 0.14 258)", "rgba(255,255,255,0.7)")} />
-                    <h4 style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700, fontSize: "0.78rem", letterSpacing: "0.14em", textTransform: "uppercase", color: textColor("board", "oklch(0.52 0.14 258)", "rgba(255,255,255,0.7)"), transition: "color 0.3s" }}>Board Seats</h4>
+                    <Award size={16} color={textColor("board", "var(--accent-blue)", "rgba(255,255,255,0.7)")} />
+                    <h4 style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700, fontSize: "0.78rem", letterSpacing: "0.14em", textTransform: "uppercase", color: textColor("board", "var(--accent-blue)", "rgba(255,255,255,0.7)"), transition: "color 0.3s" }}>Board Seats</h4>
                   </div>
                   <ul className="space-y-2">
                     {boardSeats.map((seat, i) => (
                       <li key={i} className="flex gap-2">
-                        <span className="flex-shrink-0 mt-1 w-1 h-1 rounded-full" style={{ backgroundColor: textColor("board", "oklch(0.52 0.14 258)", "rgba(255,255,255,0.7)"), marginTop: "0.4rem" }} />
+                        <span className="flex-shrink-0 mt-1 w-1 h-1 rounded-full" style={{ backgroundColor: textColor("board", "var(--accent-blue)", "rgba(255,255,255,0.7)"), marginTop: "0.4rem" }} />
                         <p style={{ fontFamily: "'Barlow', sans-serif", fontSize: "0.85rem", fontWeight: 300, color: textColor("board", "oklch(0.38 0.03 264)", "rgba(255,255,255,0.85)"), transition: "color 0.3s", lineHeight: 1.5 }}>{seat}</p>
                       </li>
                     ))}

@@ -87,7 +87,7 @@ export default function LeadGeneration() {
                 <li key={benefit} className="flex items-start gap-3">
                   <CheckCircle2
                     size={18}
-                    style={{ color: "oklch(0.62 0.13 258)", marginTop: "0.25rem", flexShrink: 0 }}
+                    style={{ color: "var(--accent-blue-light)", marginTop: "0.25rem", flexShrink: 0 }}
                   />
                   <span
                     style={{
@@ -123,7 +123,7 @@ export default function LeadGeneration() {
                     fontWeight: 600,
                     letterSpacing: "0.15em",
                     textTransform: "uppercase",
-                    color: "oklch(0.62 0.13 258)",
+                    color: "var(--accent-blue-light)",
                     marginBottom: "1.5rem",
                   }}
                 >
@@ -227,7 +227,7 @@ export default function LeadGeneration() {
                       fontWeight: 700,
                       letterSpacing: "0.12em",
                       textTransform: "uppercase",
-                      backgroundColor: submitMutation.isPending ? "oklch(0.52 0.14 258 / 0.7)" : "oklch(0.52 0.14 258)",
+                      backgroundColor: submitMutation.isPending ? "var(--accent-blue-70)" : "var(--accent-blue)",
                       color: "white",
                       border: "none",
                       borderRadius: "0.5rem",
@@ -241,13 +241,13 @@ export default function LeadGeneration() {
                     }}
                     onMouseEnter={(e) => {
                       if (!submitMutation.isPending) {
-                        e.currentTarget.style.backgroundColor = "oklch(0.62 0.13 258)";
+                        e.currentTarget.style.backgroundColor = "var(--accent-blue-light)";
                         e.currentTarget.style.transform = "translateY(-2px)";
                       }
                     }}
                     onMouseLeave={(e) => {
                       if (!submitMutation.isPending) {
-                        e.currentTarget.style.backgroundColor = "oklch(0.52 0.14 258)";
+                        e.currentTarget.style.backgroundColor = "var(--accent-blue)";
                         e.currentTarget.style.transform = "translateY(0)";
                       }
                     }}
@@ -292,7 +292,7 @@ export default function LeadGeneration() {
             ) : (
               <div className="text-center py-6">
                 <div className="mb-4 flex justify-center">
-                  <CheckCircle2 size={48} style={{ color: "oklch(0.62 0.13 258)" }} />
+                  <CheckCircle2 size={48} style={{ color: "var(--accent-blue-light)" }} />
                 </div>
                 <h4
                   style={{

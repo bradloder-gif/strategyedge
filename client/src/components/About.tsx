@@ -118,7 +118,7 @@ export default function About() {
                 className="card-hover p-8 h-full"
                 style={{
                   backgroundColor: "white",
-                  borderTop: "3px solid oklch(0.52 0.14 258)",
+                  borderTop: "3px solid var(--accent-blue)",
                   boxShadow: "0 4px 24px rgba(26,43,94,0.07)",
                 }}
               >

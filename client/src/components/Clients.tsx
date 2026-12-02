@@ -121,7 +121,7 @@ export default function Clients() {
                 className="p-6 h-full transition-all duration-300 cursor-pointer"
                 style={{
                   backgroundColor: activeSector === industry.sector ? "oklch(0.245 0.072 264)" : "white",
-                  borderTop: `3px solid ${activeSector === industry.sector ? "oklch(0.62 0.13 258)" : "oklch(0.52 0.14 258)"}`,
+                  borderTop: `3px solid ${activeSector === industry.sector ? "var(--accent-blue-light)" : "var(--accent-blue)"}`,
                   boxShadow: activeSector === industry.sector
                     ? "0 12px 32px rgba(26,43,94,0.2)"
                     : "0 2px 12px rgba(26,43,94,0.06)",
@@ -137,7 +137,7 @@ export default function Clients() {
                     fontSize: "0.8rem",
                     letterSpacing: "0.12em",
                     textTransform: "uppercase",
-                    color: activeSector === industry.sector ? "var(--accent-blue-bright)" : "oklch(0.52 0.14 258)",
+                    color: activeSector === industry.sector ? "var(--accent-blue-bright)" : "var(--accent-blue)",
                     transition: "color 0.3s",
                   }}
                 >

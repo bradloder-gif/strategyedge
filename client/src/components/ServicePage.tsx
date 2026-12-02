@@ -54,7 +54,7 @@ const labelStyle: React.CSSProperties = {
   fontSize: "0.7rem",
   fontWeight: 600,
   textTransform: "uppercase",
-  color: "oklch(0.52 0.14 258)",
+  color: "var(--accent-blue)",
 };
 
 function Reveal({ children, delay = 0, className = "" }: { children: React.ReactNode; delay?: number; className?: string }) {
@@ -142,7 +142,7 @@ export default function ServicePage({
             </nav>
 
             <div className="flex items-center gap-3 mb-5">
-              <div className="w-8 h-px" style={{ backgroundColor: "oklch(0.62 0.13 258)" }} />
+              <div className="w-8 h-px" style={{ backgroundColor: "var(--accent-blue-light)" }} />
               <span style={{ ...labelStyle, color: "var(--accent-blue-bright)" }}>{eyebrow}</span>
             </div>
 
@@ -216,7 +216,7 @@ export default function ServicePage({
                     className="p-8 h-full"
                     style={{
                       backgroundColor: "white",
-                      borderTop: "3px solid oklch(0.52 0.14 258)",
+                      borderTop: "3px solid var(--accent-blue)",
                       boxShadow: "0 2px 12px rgba(26,43,94,0.06)",
                     }}
                   >
@@ -376,7 +376,7 @@ export default function ServicePage({
                         fontWeight: 600,
                         letterSpacing: "0.14em",
                         textTransform: "uppercase",
-                        color: "oklch(0.52 0.14 258)",
+                        color: "var(--accent-blue)",
                       }}
                     >
                       Read more

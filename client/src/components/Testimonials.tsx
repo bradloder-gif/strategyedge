@@ -65,7 +65,7 @@ export default function Testimonials() {
         {/* Header */}
         <RevealEl className="mb-16 lg:mb-20">
           <div className="flex items-center gap-3 mb-5">
-            <div className="w-8 h-px" style={{ backgroundColor: "oklch(0.62 0.13 258)" }} />
+            <div className="w-8 h-px" style={{ backgroundColor: "var(--accent-blue-light)" }} />
             <span
               style={{
                 fontFamily: "'Barlow Condensed', sans-serif",
@@ -121,13 +121,13 @@ export default function Testimonials() {
                 onMouseEnter={(e) => {
                   const el = e.currentTarget;
                   el.style.backgroundColor = "oklch(0.245 0.072 264)";
-                  el.style.borderColor = "oklch(0.52 0.14 258)";
+                  el.style.borderColor = "var(--accent-blue)";
                   const quoteEl = el.querySelector("[data-quote]") as HTMLElement;
                   const authorEl = el.querySelector("[data-author]") as HTMLElement;
                   const outcomeEl = el.querySelector("[data-outcome]") as HTMLElement;
                   if (quoteEl) quoteEl.style.color = "white";
                   if (authorEl) authorEl.style.color = "rgba(255,255,255,0.7)";
-                  if (outcomeEl) outcomeEl.style.color = "oklch(0.62 0.13 258)";
+                  if (outcomeEl) outcomeEl.style.color = "var(--accent-blue-light)";
                 }}
                 onMouseLeave={(e) => {
                   const el = e.currentTarget;
@@ -138,7 +138,7 @@ export default function Testimonials() {
                   const outcomeEl = el.querySelector("[data-outcome]") as HTMLElement;
                   if (quoteEl) quoteEl.style.color = "oklch(0.4 0.05 264)";
                   if (authorEl) authorEl.style.color = "oklch(0.4 0.05 264)";
-                  if (outcomeEl) outcomeEl.style.color = "oklch(0.62 0.13 258)";
+                  if (outcomeEl) outcomeEl.style.color = "var(--accent-blue-light)";
                 }}
               >
                 {/* Quote */}
@@ -183,7 +183,7 @@ export default function Testimonials() {
                     fontWeight: 700,
                     letterSpacing: "0.1em",
                     textTransform: "uppercase",
-                    color: "oklch(0.62 0.13 258)",
+                    color: "var(--accent-blue-light)",
                     backgroundColor: "rgba(58, 107, 196, 0.08)",
                     padding: "0.5rem 0.875rem",
                     borderRadius: "0.25rem",

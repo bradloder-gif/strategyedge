@@ -26,7 +26,7 @@ export default function Footer() {
       <div
         style={{
           height: "3px",
-          background: "linear-gradient(90deg, oklch(0.245 0.072 264) 0%, oklch(0.52 0.14 258) 50%, oklch(0.245 0.072 264) 100%)",
+          background: "linear-gradient(90deg, oklch(0.245 0.072 264) 0%, var(--accent-blue) 50%, oklch(0.245 0.072 264) 100%)",
         }}
       />
 
@@ -44,7 +44,7 @@ export default function Footer() {
                   color: "white",
                 }}
               >
-                STRATEGY<span style={{ color: "oklch(0.62 0.13 258)" }}>EDGE</span>
+                STRATEGY<span style={{ color: "var(--accent-blue-light)" }}>EDGE</span>
               </span>
             </div>
             <p

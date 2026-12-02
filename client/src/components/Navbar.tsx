@@ -65,7 +65,7 @@ export default function Navbar() {
               style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700, letterSpacing: "0.12em" }}
             >
               <span style={{ color: "white" }}>STRATEGY</span>
-              <span style={{ color: "oklch(0.62 0.13 258)", fontWeight: '100' }}>EDGE</span>
+              <span style={{ color: "var(--accent-blue-light)", fontWeight: '100' }}>EDGE</span>
             </span>
             <span
               className="ml-3 text-xs font-ui text-white/50 hidden sm:block"
@@ -85,7 +85,7 @@ export default function Navbar() {
                 style={{ fontFamily: "'Barlow', sans-serif", background: "none", border: "none" }}
               >
                 {link.label}
-                <span className="absolute -bottom-1 left-0 w-0 h-[2px] transition-all duration-300 group-hover:w-full" style={{ backgroundColor: "oklch(0.62 0.13 258)" }} />
+                <span className="absolute -bottom-1 left-0 w-0 h-[2px] transition-all duration-300 group-hover:w-full" style={{ backgroundColor: "var(--accent-blue-light)" }} />
               </button>
             ))}
             <button

@@ -141,7 +141,7 @@ export default function ProjectImpact() {
               fontWeight: 700,
               letterSpacing: "0.12em",
               textTransform: "uppercase",
-              color: "oklch(0.52 0.14 258)",
+              color: "var(--accent-blue)",
               marginBottom: "1rem",
             }}
           >
@@ -213,9 +213,9 @@ export default function ProjectImpact() {
                     justifyContent: "center",
                     width: "60px",
                     height: "60px",
-                    backgroundColor: "oklch(0.52 0.14 258 / 0.15)",
+                    backgroundColor: "var(--accent-blue-15)",
                     borderRadius: "0.5rem",
-                    color: "oklch(0.52 0.14 258)",
+                    color: "var(--accent-blue)",
                     flexShrink: 0,
                   }}
                 >
@@ -228,7 +228,7 @@ export default function ProjectImpact() {
                       fontWeight: 700,
                       letterSpacing: "0.08em",
                       textTransform: "uppercase",
-                      color: "oklch(0.52 0.14 258)",
+                      color: "var(--accent-blue)",
                       marginBottom: "0.5rem",
                     }}
                   >
@@ -259,7 +259,7 @@ export default function ProjectImpact() {
                         fontWeight: 700,
                         letterSpacing: "0.08em",
                         textTransform: "uppercase",
-                        color: "oklch(0.52 0.14 258)",
+                        color: "var(--accent-blue)",
                         marginBottom: "0.75rem",
                       }}
                     >
@@ -282,7 +282,7 @@ export default function ProjectImpact() {
                         fontWeight: 700,
                         letterSpacing: "0.08em",
                         textTransform: "uppercase",
-                        color: "oklch(0.52 0.14 258)",
+                        color: "var(--accent-blue)",
                         marginBottom: "0.75rem",
                       }}
                     >
@@ -308,7 +308,7 @@ export default function ProjectImpact() {
                       fontWeight: 700,
                       letterSpacing: "0.08em",
                       textTransform: "uppercase",
-                      color: "oklch(0.52 0.14 258)",
+                      color: "var(--accent-blue)",
                       marginBottom: "1rem",
                     }}
                   >
@@ -337,7 +337,7 @@ export default function ProjectImpact() {
                           style={{
                             width: "20px",
                             height: "20px",
-                            color: "oklch(0.52 0.14 258)",
+                            color: "var(--accent-blue)",
                             flexShrink: 0,
                             marginTop: "2px",
                           }}

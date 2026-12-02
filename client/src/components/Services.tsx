@@ -97,7 +97,7 @@ export default function Services() {
       {/* Overlay */}
       <div
         className="absolute inset-0"
-        style={{ background: "linear-gradient(135deg, rgba(26,43,94,0.97) 0%, rgba(26,43,94,0.93) 100%)" }}
+        style={{ background: "linear-gradient(135deg, color-mix(in srgb, var(--navy-700) 97%, transparent) 0%, color-mix(in srgb, var(--navy-700) 93%, transparent) 100%)" }}
       />
 
       <div className="container relative z-10">
@@ -118,7 +118,7 @@ export default function Services() {
                 fontFamily: "'Playfair Display', serif",
                 fontSize: "clamp(2rem, 3.5vw, 3rem)",
                 fontWeight: 700,
-                color: "white",
+                color: "var(--white)",
                 lineHeight: 1.2,
               }}
             >
@@ -131,7 +131,7 @@ export default function Services() {
               fontFamily: "'Barlow', sans-serif",
               fontSize: "0.9375rem",
               fontWeight: 300,
-              color: "rgba(255,255,255,0.6)",
+              color: "color-mix(in srgb, var(--white) 60%, transparent)",
               lineHeight: 1.7,
             }}
           >
@@ -140,21 +140,21 @@ export default function Services() {
         </div>
 
         {/* Services grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px" style={{ backgroundColor: "rgba(255,255,255,0.08)" }}>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px" style={{ backgroundColor: "color-mix(in srgb, var(--white) 8%, transparent)" }}>
           {services.map((service, i) => (
             <RevealCard key={service.title} delay={i * 80}>
               <div
                 className="p-8 h-full group transition-colors duration-300"
-                style={{ backgroundColor: "rgba(26,43,94,0.6)" }}
-                onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "rgba(58,107,196,0.15)")}
-                onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "rgba(26,43,94,0.6)")}
+                style={{ backgroundColor: "color-mix(in srgb, var(--navy-700) 60%, transparent)" }}
+                onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "color-mix(in srgb, var(--accent-blue) 15%, transparent)")}
+                onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "color-mix(in srgb, var(--navy-700) 60%, transparent)")}
               >
                 <div className="flex items-start gap-4 mb-4">
                   <div
                     className="w-9 h-9 flex items-center justify-center flex-shrink-0 mt-0.5"
                     style={{ backgroundColor: "var(--accent-blue)" }}
                   >
-                    <service.icon size={17} color="white" />
+                    <service.icon size={17} color="currentColor" style={{ color: "var(--white)" }} />
                   </div>
                   <h4
                     style={{
@@ -163,7 +163,7 @@ export default function Services() {
                       fontSize: "0.95rem",
                       letterSpacing: "0.07em",
                       textTransform: "uppercase",
-                      color: "white",
+                      color: "var(--white)",
                       lineHeight: 1.3,
                     }}
                   >
@@ -175,7 +175,7 @@ export default function Services() {
                     fontFamily: "'Barlow', sans-serif",
                     fontSize: "0.875rem",
                     fontWeight: 300,
-                    color: "rgba(255,255,255,0.65)",
+                    color: "color-mix(in srgb, var(--white) 65%, transparent)",
                     lineHeight: 1.75,
                   }}
                 >

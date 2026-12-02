@@ -30,14 +30,14 @@ export default function Hero() {
       <div
         className="absolute inset-0"
         style={{
-          background: "linear-gradient(135deg, rgba(26,43,94,0.88) 0%, rgba(26,43,94,0.70) 50%, rgba(26,43,94,0.55) 100%)",
+          background: "linear-gradient(135deg, color-mix(in srgb, var(--navy-700) 88%, transparent) 0%, color-mix(in srgb, var(--navy-700) 70%, transparent) 50%, color-mix(in srgb, var(--navy-700) 55%, transparent) 100%)",
         }}
       />
 
       {/* Accent corner square (brand motif from PPT) */}
       <div
         className="absolute top-0 right-0 w-16 h-16"
-        style={{ backgroundColor: "oklch(0.245 0.072 264)", opacity: 0.9 }}
+        style={{ backgroundColor: "var(--navy-800)", opacity: 0.9 }}
       />
 
       <div className="container relative z-10 pt-24">
@@ -120,7 +120,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.65 }}
             className="flex flex-wrap gap-8 mt-16 pt-10"
-            style={{ borderTop: "1px solid rgba(255,255,255,0.15)" }}
+            style={{ borderTop: "1px solid color-mix(in srgb, var(--white) 15%, transparent)" }}
           >
             {[
               { value: "20+", label: "Years Experience" },

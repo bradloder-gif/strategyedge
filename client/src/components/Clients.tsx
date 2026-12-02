@@ -76,7 +76,7 @@ export default function Clients() {
     <section
       id="clients"
       className="py-24 lg:py-32"
-      style={{ backgroundColor: "oklch(0.975 0.006 85)", paddingTop: "7rem" }}
+      style={{ backgroundColor: "var(--offwhite)", paddingTop: "7rem" }}
     >
       <div className="container">
         {/* Header */}
@@ -91,7 +91,7 @@ export default function Clients() {
                 fontFamily: "'Playfair Display', serif",
                 fontSize: "clamp(2rem, 3.5vw, 3rem)",
                 fontWeight: 700,
-                color: "oklch(0.245 0.072 264)",
+                color: "var(--navy-800)",
                 lineHeight: 1.2,
                 maxWidth: "32rem",
               }}
@@ -103,7 +103,7 @@ export default function Clients() {
                 fontFamily: "'Barlow', sans-serif",
                 fontSize: "0.9375rem",
                 fontWeight: 300,
-                color: "oklch(0.48 0.04 264)",
+                color: "var(--ink-500)",
                 lineHeight: 1.7,
                 maxWidth: "22rem",
               }}
@@ -120,11 +120,11 @@ export default function Clients() {
               <div
                 className="p-6 h-full transition-all duration-300 cursor-pointer"
                 style={{
-                  backgroundColor: activeSector === industry.sector ? "oklch(0.245 0.072 264)" : "white",
+                  backgroundColor: activeSector === industry.sector ? "var(--navy-800)" : "var(--white)",
                   borderTop: `3px solid ${activeSector === industry.sector ? "var(--accent-blue-light)" : "var(--accent-blue)"}`,
                   boxShadow: activeSector === industry.sector
-                    ? "0 12px 32px rgba(26,43,94,0.2)"
-                    : "0 2px 12px rgba(26,43,94,0.06)",
+                    ? "0 12px 32px color-mix(in srgb, var(--navy-700) 20%, transparent)"
+                    : "0 2px 12px color-mix(in srgb, var(--navy-700) 6%, transparent)",
                 }}
                 onMouseEnter={() => setActiveSector(industry.sector)}
                 onMouseLeave={() => setActiveSector(null)}
@@ -151,7 +151,7 @@ export default function Clients() {
                         fontFamily: "'Barlow', sans-serif",
                         fontSize: "0.8rem",
                         fontWeight: activeSector === industry.sector ? 400 : 300,
-                        color: activeSector === industry.sector ? "rgba(255,255,255,0.85)" : "oklch(0.42 0.03 264)",
+                        color: activeSector === industry.sector ? "color-mix(in srgb, var(--white) 85%, transparent)" : "var(--ink-600)",
                         lineHeight: 1.6,
                         transition: "color 0.3s",
                       }}
@@ -170,7 +170,7 @@ export default function Clients() {
           <div
             className="flex flex-wrap gap-8 justify-center p-8"
             style={{
-              backgroundColor: "oklch(0.245 0.072 264)",
+              backgroundColor: "var(--navy-800)",
             }}
           >
             {[
@@ -185,7 +185,7 @@ export default function Clients() {
                     fontFamily: "'Playfair Display', serif",
                     fontSize: "1.75rem",
                     fontWeight: 700,
-                    color: "white",
+                    color: "var(--white)",
                     lineHeight: 1,
                   }}
                 >
@@ -198,7 +198,7 @@ export default function Clients() {
                     fontWeight: 400,
                     letterSpacing: "0.1em",
                     textTransform: "uppercase",
-                    color: "rgba(255,255,255,0.5)",
+                    color: "color-mix(in srgb, var(--white) 50%, transparent)",
                     marginTop: "0.4rem",
                   }}
                 >

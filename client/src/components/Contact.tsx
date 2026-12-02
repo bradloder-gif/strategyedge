@@ -73,9 +73,9 @@ export default function Contact() {
   const inputStyle: React.CSSProperties = {
     width: "100%",
     padding: "0.875rem 1rem",
-    backgroundColor: "rgba(255,255,255,0.07)",
-    border: "1px solid rgba(255,255,255,0.2)",
-    color: "white",
+    backgroundColor: "color-mix(in srgb, var(--white) 7%, transparent)",
+    border: "1px solid color-mix(in srgb, var(--white) 20%, transparent)",
+    color: "var(--white)",
     fontFamily: "'Barlow', sans-serif",
     fontSize: "0.9rem",
     fontWeight: 300,
@@ -89,7 +89,7 @@ export default function Contact() {
     fontWeight: 600,
     letterSpacing: "0.12em",
     textTransform: "uppercase" as const,
-    color: "rgba(255,255,255,0.55)",
+    color: "color-mix(in srgb, var(--white) 55%, transparent)",
     display: "block",
     marginBottom: "0.5rem",
   };
@@ -110,7 +110,7 @@ export default function Contact() {
       {/* Overlay */}
       <div
         className="absolute inset-0"
-        style={{ background: "linear-gradient(135deg, rgba(26,43,94,0.97) 0%, rgba(26,43,94,0.92) 100%)" }}
+        style={{ background: "linear-gradient(135deg, color-mix(in srgb, var(--navy-700) 97%, transparent) 0%, color-mix(in srgb, var(--navy-700) 92%, transparent) 100%)" }}
       />
 
       <div className="container relative z-10">
@@ -138,7 +138,7 @@ export default function Contact() {
                 fontFamily: "'Playfair Display', serif",
                 fontSize: "clamp(2rem, 3.5vw, 3rem)",
                 fontWeight: 700,
-                color: "white",
+                color: "var(--white)",
                 lineHeight: 1.2,
               }}
             >
@@ -150,7 +150,7 @@ export default function Contact() {
                 fontFamily: "'Barlow', sans-serif",
                 fontSize: "1rem",
                 fontWeight: 300,
-                color: "rgba(255,255,255,0.65)",
+                color: "color-mix(in srgb, var(--white) 65%, transparent)",
                 lineHeight: 1.75,
               }}
             >
@@ -168,14 +168,14 @@ export default function Contact() {
                   className="w-10 h-10 flex items-center justify-center flex-shrink-0"
                   style={{ backgroundColor: "var(--accent-blue)" }}
                 >
-                  <Mail size={16} color="white" />
+                  <Mail size={16} color="currentColor" style={{ color: "var(--white)" }} />
                 </div>
                 <span
                   style={{
                     fontFamily: "'Barlow', sans-serif",
                     fontSize: "0.9rem",
                     fontWeight: 300,
-                    color: "rgba(255,255,255,0.7)",
+                    color: "color-mix(in srgb, var(--white) 70%, transparent)",
                     transition: "color 0.2s",
                   }}
                   className="group-hover:text-white"
@@ -193,14 +193,14 @@ export default function Contact() {
                   className="w-10 h-10 flex items-center justify-center flex-shrink-0"
                   style={{ backgroundColor: "var(--accent-blue)" }}
                 >
-                  <Phone size={16} color="white" />
+                  <Phone size={16} color="currentColor" style={{ color: "var(--white)" }} />
                 </div>
                 <span
                   style={{
                     fontFamily: "'Barlow', sans-serif",
                     fontSize: "0.9rem",
                     fontWeight: 300,
-                    color: "rgba(255,255,255,0.7)",
+                    color: "color-mix(in srgb, var(--white) 70%, transparent)",
                     transition: "color 0.2s",
                   }}
                   className="group-hover:text-white"
@@ -220,14 +220,14 @@ export default function Contact() {
                   className="w-10 h-10 flex items-center justify-center flex-shrink-0"
                   style={{ backgroundColor: "var(--accent-blue)" }}
                 >
-                  <Linkedin size={16} color="white" />
+                  <Linkedin size={16} color="currentColor" style={{ color: "var(--white)" }} />
                 </div>
                 <span
                   style={{
                     fontFamily: "'Barlow', sans-serif",
                     fontSize: "0.9rem",
                     fontWeight: 300,
-                    color: "rgba(255,255,255,0.7)",
+                    color: "color-mix(in srgb, var(--white) 70%, transparent)",
                     transition: "color 0.2s",
                   }}
                   className="group-hover:text-white"
@@ -238,13 +238,13 @@ export default function Contact() {
             </div>
 
             {/* Divider */}
-            <div className="mt-12 pt-10" style={{ borderTop: "1px solid rgba(255,255,255,0.12)" }}>
+            <div className="mt-12 pt-10" style={{ borderTop: "1px solid color-mix(in srgb, var(--white) 12%, transparent)" }}>
               <p
                 style={{
                   fontFamily: "'Playfair Display', serif",
                   fontSize: "1.125rem",
                   fontStyle: "italic",
-                  color: "rgba(255,255,255,0.5)",
+                  color: "color-mix(in srgb, var(--white) 50%, transparent)",
                   lineHeight: 1.6,
                 }}
               >
@@ -282,22 +282,22 @@ export default function Contact() {
               <div
                 className="flex flex-col items-center justify-center h-full text-center p-12"
                 style={{
-                  backgroundColor: "rgba(255,255,255,0.05)",
-                  border: "1px solid rgba(255,255,255,0.12)",
+                  backgroundColor: "color-mix(in srgb, var(--white) 5%, transparent)",
+                  border: "1px solid color-mix(in srgb, var(--white) 12%, transparent)",
                 }}
               >
                 <div
                   className="w-14 h-14 flex items-center justify-center mb-6"
                   style={{ backgroundColor: "var(--accent-blue)" }}
                 >
-                  <ArrowRight size={24} color="white" />
+                  <ArrowRight size={24} color="currentColor" style={{ color: "var(--white)" }} />
                 </div>
                 <h3
                   style={{
                     fontFamily: "'Playfair Display', serif",
                     fontSize: "1.5rem",
                     fontWeight: 700,
-                    color: "white",
+                    color: "var(--white)",
                     marginBottom: "0.75rem",
                   }}
                 >
@@ -308,7 +308,7 @@ export default function Contact() {
                     fontFamily: "'Barlow', sans-serif",
                     fontSize: "0.9rem",
                     fontWeight: 300,
-                    color: "rgba(255,255,255,0.6)",
+                    color: "color-mix(in srgb, var(--white) 60%, transparent)",
                     lineHeight: 1.7,
                   }}
                 >
@@ -320,8 +320,8 @@ export default function Contact() {
                 onSubmit={handleSubmit}
                 className="space-y-5"
                 style={{
-                  backgroundColor: "rgba(255,255,255,0.04)",
-                  border: "1px solid rgba(255,255,255,0.1)",
+                  backgroundColor: "color-mix(in srgb, var(--white) 4%, transparent)",
+                  border: "1px solid color-mix(in srgb, var(--white) 10%, transparent)",
                   padding: "2.5rem",
                 }}
               >
@@ -332,7 +332,7 @@ export default function Contact() {
                     fontSize: "0.85rem",
                     letterSpacing: "0.15em",
                     textTransform: "uppercase",
-                    color: "rgba(255,255,255,0.5)",
+                    color: "color-mix(in srgb, var(--white) 50%, transparent)",
                     marginBottom: "1.5rem",
                   }}
                 >
@@ -353,7 +353,7 @@ export default function Contact() {
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       style={inputStyle}
                       onFocus={(e) => (e.target.style.borderColor = "var(--accent-blue-light)")}
-                      onBlur={(e) => (e.target.style.borderColor = "rgba(255,255,255,0.2)")}
+                      onBlur={(e) => (e.target.style.borderColor = "color-mix(in srgb, var(--white) 20%, transparent)")}
                     />
                   </div>
                   <div>
@@ -369,7 +369,7 @@ export default function Contact() {
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       style={inputStyle}
                       onFocus={(e) => (e.target.style.borderColor = "var(--accent-blue-light)")}
-                      onBlur={(e) => (e.target.style.borderColor = "rgba(255,255,255,0.2)")}
+                      onBlur={(e) => (e.target.style.borderColor = "color-mix(in srgb, var(--white) 20%, transparent)")}
                     />
                   </div>
                 </div>
@@ -386,7 +386,7 @@ export default function Contact() {
                     onChange={(e) => setFormData({ ...formData, organisation: e.target.value })}
                     style={inputStyle}
                     onFocus={(e) => (e.target.style.borderColor = "var(--accent-blue-light)")}
-                    onBlur={(e) => (e.target.style.borderColor = "rgba(255,255,255,0.2)")}
+                    onBlur={(e) => (e.target.style.borderColor = "color-mix(in srgb, var(--white) 20%, transparent)")}
                   />
                 </div>
 
@@ -402,7 +402,7 @@ export default function Contact() {
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     style={{ ...inputStyle, resize: "vertical" }}
                     onFocus={(e) => (e.target.style.borderColor = "var(--accent-blue-light)")}
-                    onBlur={(e) => (e.target.style.borderColor = "rgba(255,255,255,0.2)")}
+                    onBlur={(e) => (e.target.style.borderColor = "color-mix(in srgb, var(--white) 20%, transparent)")}
                   />
                 </div>
 
@@ -425,7 +425,7 @@ export default function Contact() {
                     style={{
                       fontFamily: "'Barlow', sans-serif",
                       fontSize: "0.85rem",
-                      color: "oklch(0.78 0.14 30)",
+                      color: "var(--destructive-soft)",
                       lineHeight: 1.6,
                     }}
                   >
@@ -456,7 +456,7 @@ export default function Contact() {
                     fontFamily: "'Barlow', sans-serif",
                     fontSize: "0.72rem",
                     fontWeight: 300,
-                    color: "rgba(255,255,255,0.45)",
+                    color: "color-mix(in srgb, var(--white) 45%, transparent)",
                     lineHeight: 1.6,
                     marginTop: "0.75rem",
                   }}

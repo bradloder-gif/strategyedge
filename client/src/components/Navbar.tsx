@@ -39,8 +39,8 @@ export default function Navbar() {
     <header
       className="fixed top-0 left-0 right-0 z-50 transition-all duration-400"
       style={{
-        backgroundColor: scrolled ? "oklch(0.245 0.072 264)" : "transparent",
-        boxShadow: scrolled ? "0 2px 24px rgba(0,0,0,0.25)" : "none",
+        backgroundColor: scrolled ? "var(--navy-800)" : "transparent",
+        boxShadow: scrolled ? "0 2px 24px color-mix(in srgb, var(--black) 25%, transparent)" : "none",
         backdropFilter: scrolled ? "blur(8px)" : "none",
       }}
     >
@@ -64,7 +64,7 @@ export default function Navbar() {
               className="font-label text-white text-xl tracking-widest"
               style={{ fontFamily: "'Barlow Condensed', sans-serif", fontWeight: 700, letterSpacing: "0.12em" }}
             >
-              <span style={{ color: "white" }}>STRATEGY</span>
+              <span style={{ color: "var(--white)" }}>STRATEGY</span>
               <span style={{ color: "var(--accent-blue-light)", fontWeight: '100' }}>EDGE</span>
             </span>
             <span
@@ -113,8 +113,8 @@ export default function Navbar() {
         <div
           className="lg:hidden border-t"
           style={{
-            backgroundColor: "oklch(0.245 0.072 264)",
-            borderColor: "rgba(255,255,255,0.1)",
+            backgroundColor: "var(--navy-800)",
+            borderColor: "color-mix(in srgb, var(--white) 10%, transparent)",
           }}
         >
           <div className="container py-4 flex flex-col gap-1">
@@ -127,7 +127,7 @@ export default function Navbar() {
                   fontFamily: "'Barlow', sans-serif",
                   background: "none",
                   border: "none",
-                  borderBottom: "1px solid rgba(255,255,255,0.08)",
+                  borderBottom: "1px solid color-mix(in srgb, var(--white) 8%, transparent)",
                 }}
               >
                 {link.label}

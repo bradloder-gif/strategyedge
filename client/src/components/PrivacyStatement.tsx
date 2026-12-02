@@ -12,7 +12,7 @@ const bodyStyle: React.CSSProperties = {
   fontSize: "0.9rem",
   fontWeight: 300,
   lineHeight: 1.8,
-  color: "rgba(26,43,94,0.78)",
+  color: "color-mix(in srgb, var(--navy-700) 78%, transparent)",
   marginBottom: "1rem",
 };
 
@@ -32,8 +32,8 @@ export default function PrivacyStatement() {
       id="privacy"
       className="py-20 lg:py-24"
       style={{
-        backgroundColor: "oklch(0.975 0.006 85)",
-        borderTop: "1px solid rgba(26,43,94,0.1)",
+        backgroundColor: "var(--offwhite)",
+        borderTop: "1px solid color-mix(in srgb, var(--navy-700) 10%, transparent)",
       }}
     >
       <div className="container">
@@ -60,7 +60,7 @@ export default function PrivacyStatement() {
               fontFamily: "'Playfair Display', serif",
               fontSize: "clamp(1.6rem, 2.5vw, 2.25rem)",
               fontWeight: 700,
-              color: "oklch(0.245 0.072 264)",
+              color: "var(--navy-800)",
               lineHeight: 1.25,
             }}
           >
@@ -109,7 +109,7 @@ export default function PrivacyStatement() {
               fontFamily: "'Barlow', sans-serif",
               fontSize: "0.75rem",
               fontWeight: 300,
-              color: "rgba(26,43,94,0.45)",
+              color: "color-mix(in srgb, var(--navy-700) 45%, transparent)",
               marginTop: "2rem",
             }}
           >

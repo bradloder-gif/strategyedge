@@ -54,7 +54,7 @@ export default function Testimonials() {
       id="testimonials"
       className="relative py-24 lg:py-32"
       style={{
-        backgroundColor: "oklch(0.975 0.006 85)",
+        backgroundColor: "var(--offwhite)",
         clipPath: "polygon(0 8%, 100% 0, 100% 100%, 0 92%)",
         marginTop: "-3rem",
         paddingTop: "8rem",
@@ -84,7 +84,7 @@ export default function Testimonials() {
               fontFamily: "'Playfair Display', serif",
               fontSize: "clamp(2rem, 3.5vw, 3rem)",
               fontWeight: 700,
-              color: "oklch(0.245 0.072 264)",
+              color: "var(--navy-800)",
               lineHeight: 1.2,
               marginBottom: "1rem",
             }}
@@ -96,7 +96,7 @@ export default function Testimonials() {
               fontFamily: "'Barlow', sans-serif",
               fontSize: "1rem",
               fontWeight: 300,
-              color: "oklch(0.4 0.05 264)",
+              color: "var(--ink-600)",
               lineHeight: 1.75,
               maxWidth: "42rem",
             }}
@@ -112,32 +112,32 @@ export default function Testimonials() {
               <div
                 className="group relative h-full transition-all duration-300 hover:shadow-lg"
                 style={{
-                  backgroundColor: "white",
-                  border: "1px solid rgba(26,43,94,0.08)",
+                  backgroundColor: "var(--white)",
+                  border: "1px solid color-mix(in srgb, var(--navy-700) 8%, transparent)",
                   padding: "2rem",
                   borderRadius: "0.5rem",
                   cursor: "pointer",
                 }}
                 onMouseEnter={(e) => {
                   const el = e.currentTarget;
-                  el.style.backgroundColor = "oklch(0.245 0.072 264)";
+                  el.style.backgroundColor = "var(--navy-800)";
                   el.style.borderColor = "var(--accent-blue)";
                   const quoteEl = el.querySelector("[data-quote]") as HTMLElement;
                   const authorEl = el.querySelector("[data-author]") as HTMLElement;
                   const outcomeEl = el.querySelector("[data-outcome]") as HTMLElement;
-                  if (quoteEl) quoteEl.style.color = "white";
-                  if (authorEl) authorEl.style.color = "rgba(255,255,255,0.7)";
+                  if (quoteEl) quoteEl.style.color = "var(--white)";
+                  if (authorEl) authorEl.style.color = "color-mix(in srgb, var(--white) 70%, transparent)";
                   if (outcomeEl) outcomeEl.style.color = "var(--accent-blue-light)";
                 }}
                 onMouseLeave={(e) => {
                   const el = e.currentTarget;
-                  el.style.backgroundColor = "white";
-                  el.style.borderColor = "rgba(26,43,94,0.08)";
+                  el.style.backgroundColor = "var(--white)";
+                  el.style.borderColor = "color-mix(in srgb, var(--navy-700) 8%, transparent)";
                   const quoteEl = el.querySelector("[data-quote]") as HTMLElement;
                   const authorEl = el.querySelector("[data-author]") as HTMLElement;
                   const outcomeEl = el.querySelector("[data-outcome]") as HTMLElement;
-                  if (quoteEl) quoteEl.style.color = "oklch(0.4 0.05 264)";
-                  if (authorEl) authorEl.style.color = "oklch(0.4 0.05 264)";
+                  if (quoteEl) quoteEl.style.color = "var(--ink-600)";
+                  if (authorEl) authorEl.style.color = "var(--ink-600)";
                   if (outcomeEl) outcomeEl.style.color = "var(--accent-blue-light)";
                 }}
               >
@@ -148,7 +148,7 @@ export default function Testimonials() {
                     fontFamily: "'Barlow', sans-serif",
                     fontSize: "0.95rem",
                     fontWeight: 300,
-                    color: "oklch(0.4 0.05 264)",
+                    color: "var(--ink-600)",
                     lineHeight: 1.75,
                     marginBottom: "1.5rem",
                     transition: "color 0.3s",
@@ -165,7 +165,7 @@ export default function Testimonials() {
                       fontFamily: "'Barlow', sans-serif",
                       fontSize: "0.85rem",
                       fontWeight: 600,
-                      color: "oklch(0.4 0.05 264)",
+                      color: "var(--ink-600)",
                       transition: "color 0.3s",
                     }}
                   >
@@ -184,7 +184,7 @@ export default function Testimonials() {
                     letterSpacing: "0.1em",
                     textTransform: "uppercase",
                     color: "var(--accent-blue-light)",
-                    backgroundColor: "rgba(58, 107, 196, 0.08)",
+                    backgroundColor: "color-mix(in srgb, var(--accent-blue) 8%, transparent)",
                     padding: "0.5rem 0.875rem",
                     borderRadius: "0.25rem",
                     transition: "color 0.3s",

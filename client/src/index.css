@@ -55,29 +55,50 @@
   --color-sidebar-ring: var(--sidebar-ring);
 
   /* Brand custom tokens */
-  --color-navy: oklch(0.245 0.072 264);
-  --color-navy-dark: oklch(0.18 0.065 264);
+  --color-navy: var(--navy-800);
+  --color-navy-dark: var(--navy-900);
   --color-navy-light: oklch(0.32 0.08 264);
   --color-accent-blue: var(--accent-blue);
   --color-accent-blue-light: var(--accent-blue-light);
   --color-accent-blue-bright: var(--accent-blue-bright);
-  --color-offwhite: oklch(0.975 0.006 85);
+  --color-offwhite: var(--offwhite);
 }
 
 :root {
   --radius: 0.25rem;
-  --background: oklch(0.975 0.006 85);
-  --foreground: oklch(0.14 0.02 264);
+
+  /* ---- Palette scale ------------------------------------------------
+     Every colour the site paints lives here; components reference these
+     names only. Navy steps run 950 (deepest) to 300 (lightest on dark);
+     ink steps are text on light. Alpha variants are derived with
+     color-mix() from these tokens rather than stored as separate colours. */
+  --white: oklch(1 0 0);
+  --black: oklch(0 0 0);
+  --offwhite: oklch(0.975 0.006 85);
+  --navy-950: oklch(0.15 0.05 258);
+  --navy-900: oklch(0.18 0.065 264);
+  --navy-850: oklch(0.2 0.04 258);
+  --navy-800: oklch(0.245 0.072 264);
+  --navy-750: oklch(0.3 0.04 258);
+  --navy-700: oklch(0.3065 0.0937 266.91); /* legacy overlay navy (#1A2B5E) */
+  --navy-300: oklch(0.7 0.04 258);
+  --ink-900: oklch(0.14 0.02 264);
+  --ink-600: oklch(0.38 0.03 264);
+  --ink-500: oklch(0.48 0.04 264);
+  --destructive-soft: oklch(0.78 0.14 30);
+  --red-600: oklch(0.5771 0.2152 27.33);  /* legacy alert red (#DC2626) */
+  --background: var(--offwhite);
+  --foreground: var(--ink-900);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.14 0.02 264);
+  --card-foreground: var(--ink-900);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.14 0.02 264);
-  --primary: oklch(0.245 0.072 264);
+  --popover-foreground: var(--ink-900);
+  --primary: var(--navy-800);
   --primary-foreground: oklch(0.98 0 0);
   --secondary: oklch(0.93 0.01 264);
-  --secondary-foreground: oklch(0.245 0.072 264);
+  --secondary-foreground: var(--navy-800);
   --muted: oklch(0.945 0.008 264);
-  --muted-foreground: oklch(0.48 0.04 264);
+  --muted-foreground: var(--ink-500);
   --accent: oklch(0.52 0.14 258);
   --accent-blue: oklch(0.52 0.14 258);
   --accent-blue-light: oklch(0.62 0.13 258);
@@ -95,7 +116,7 @@
   --chart-3: oklch(0.62 0.13 258);
   --chart-4: oklch(0.72 0.12 75);
   --chart-5: oklch(0.32 0.08 264);
-  --sidebar: oklch(0.245 0.072 264);
+  --sidebar: var(--navy-800);
   --sidebar-foreground: oklch(0.98 0 0);
   --sidebar-primary: oklch(0.52 0.14 258);
   --sidebar-primary-foreground: oklch(0.98 0 0);

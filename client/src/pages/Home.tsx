@@ -17,15 +17,15 @@ import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
-    <div className="min-h-screen" style={{ backgroundColor: "oklch(0.975 0.006 85)" }}>
+    <div className="min-h-screen" style={{ backgroundColor: "var(--offwhite)" }}>
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:px-5 focus:py-3 focus:text-sm focus:font-semibold"
         style={{
           fontFamily: "'Barlow', sans-serif",
-          backgroundColor: "white",
-          color: "oklch(0.245 0.072 264)",
-          boxShadow: "0 4px 16px rgba(0,0,0,0.25)",
+          backgroundColor: "var(--white)",
+          color: "var(--navy-800)",
+          boxShadow: "0 4px 16px color-mix(in srgb, var(--black) 25%, transparent)",
         }}
       >
         Skip to content

@@ -76,7 +76,7 @@ export default function About() {
     <section
       id="about"
       className="py-24 lg:py-32"
-      style={{ backgroundColor: "oklch(0.975 0.006 85)", paddingTop: "8rem" }}
+      style={{ backgroundColor: "var(--offwhite)", paddingTop: "8rem" }}
     >
       <div className="container">
         {/* Section header */}
@@ -91,7 +91,7 @@ export default function About() {
               fontFamily: "'Playfair Display', serif",
               fontSize: "clamp(2rem, 3.5vw, 3rem)",
               fontWeight: 700,
-              color: "oklch(0.245 0.072 264)",
+              color: "var(--navy-800)",
               lineHeight: 1.2,
             }}
           >
@@ -102,7 +102,7 @@ export default function About() {
               fontFamily: "'Barlow', sans-serif",
               fontSize: "1.0625rem",
               fontWeight: 300,
-              color: "oklch(0.38 0.03 264)",
+              color: "var(--ink-600)",
               lineHeight: 1.75,
             }}
           >
@@ -117,16 +117,16 @@ export default function About() {
               <div
                 className="card-hover p-8 h-full"
                 style={{
-                  backgroundColor: "white",
+                  backgroundColor: "var(--white)",
                   borderTop: "3px solid var(--accent-blue)",
-                  boxShadow: "0 4px 24px rgba(26,43,94,0.07)",
+                  boxShadow: "0 4px 24px color-mix(in srgb, var(--navy-700) 7%, transparent)",
                 }}
               >
                 <div
                   className="w-10 h-10 flex items-center justify-center mb-5"
-                  style={{ backgroundColor: "oklch(0.245 0.072 264)" }}
+                  style={{ backgroundColor: "var(--navy-800)" }}
                 >
-                  <pillar.icon size={20} color="white" />
+                  <pillar.icon size={20} color="currentColor" style={{ color: "var(--white)" }} />
                 </div>
                 <h4
                   className="mb-3"
@@ -136,7 +136,7 @@ export default function About() {
                     fontSize: "0.9rem",
                     letterSpacing: "0.08em",
                     textTransform: "uppercase",
-                    color: "oklch(0.245 0.072 264)",
+                    color: "var(--navy-800)",
                   }}
                 >
                   {pillar.title}
@@ -146,7 +146,7 @@ export default function About() {
                     fontFamily: "'Barlow', sans-serif",
                     fontSize: "0.9rem",
                     fontWeight: 300,
-                    color: "oklch(0.42 0.03 264)",
+                    color: "var(--ink-600)",
                     lineHeight: 1.7,
                   }}
                 >

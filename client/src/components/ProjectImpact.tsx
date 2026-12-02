@@ -108,7 +108,7 @@ export default function ProjectImpact() {
   return (
     <section
       style={{
-        backgroundColor: "oklch(0.975 0.006 85)",
+        backgroundColor: "var(--offwhite)",
         padding: "6rem 2rem",
         position: "relative",
       }}
@@ -121,7 +121,7 @@ export default function ProjectImpact() {
           left: 0,
           right: 0,
           height: "60px",
-          background: "oklch(0.15 0.05 258)",
+          background: "var(--navy-950)",
           clipPath: "polygon(0 100%, 100% 0, 100% 100%)",
         }}
       />
@@ -152,7 +152,7 @@ export default function ProjectImpact() {
               fontFamily: "'Playfair Display', serif",
               fontSize: "2.5rem",
               fontWeight: 700,
-              color: "oklch(0.15 0.05 258)",
+              color: "var(--navy-950)",
               marginBottom: "1rem",
               lineHeight: 1.2,
             }}
@@ -162,7 +162,7 @@ export default function ProjectImpact() {
           <p
             style={{
               fontSize: "1rem",
-              color: "oklch(0.4 0.05 258)",
+              color: "var(--ink-600)",
               maxWidth: "600px",
               margin: "0 auto",
               lineHeight: 1.6,
@@ -190,17 +190,17 @@ export default function ProjectImpact() {
               key={study.id}
               variants={cardVariants}
               style={{
-                backgroundColor: "oklch(0.2 0.04 258)",
+                backgroundColor: "var(--navy-850)",
                 borderRadius: "0.5rem",
                 overflow: "hidden",
-                border: "1px solid oklch(0.3 0.04 258)",
+                border: "1px solid var(--navy-750)",
               }}
             >
               {/* Card Header with Category */}
               <div
                 style={{
                   padding: "2rem",
-                  borderBottom: "1px solid oklch(0.3 0.04 258)",
+                  borderBottom: "1px solid var(--navy-750)",
                   display: "flex",
                   gap: "1.5rem",
                   alignItems: "flex-start",
@@ -239,7 +239,7 @@ export default function ProjectImpact() {
                       fontFamily: "'Playfair Display', serif",
                       fontSize: "1.5rem",
                       fontWeight: 700,
-                      color: "white",
+                      color: "var(--white)",
                       lineHeight: 1.2,
                     }}
                   >
@@ -268,7 +268,7 @@ export default function ProjectImpact() {
                     <p
                       style={{
                         fontSize: "0.9rem",
-                        color: "oklch(0.7 0.04 258)",
+                        color: "var(--navy-300)",
                         lineHeight: 1.6,
                       }}
                     >
@@ -291,7 +291,7 @@ export default function ProjectImpact() {
                     <p
                       style={{
                         fontSize: "0.9rem",
-                        color: "oklch(0.7 0.04 258)",
+                        color: "var(--navy-300)",
                         lineHeight: 1.6,
                       }}
                     >
@@ -345,7 +345,7 @@ export default function ProjectImpact() {
                         <span
                           style={{
                             fontSize: "0.9rem",
-                            color: "oklch(0.7 0.04 258)",
+                            color: "var(--navy-300)",
                             lineHeight: 1.5,
                           }}
                         >
@@ -369,7 +369,7 @@ export default function ProjectImpact() {
           left: 0,
           right: 0,
           height: "60px",
-          background: "oklch(0.15 0.05 258)",
+          background: "var(--navy-950)",
           clipPath: "polygon(0 0, 100% 100%, 0 100%)",
         }}
       />

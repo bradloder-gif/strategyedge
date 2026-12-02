@@ -42,7 +42,7 @@ export default function LeadGeneration() {
   return (
     <section
       style={{
-        backgroundColor: "oklch(0.245 0.072 264)",
+        backgroundColor: "var(--navy-800)",
         paddingTop: "4rem",
         paddingBottom: "4rem",
       }}
@@ -56,7 +56,7 @@ export default function LeadGeneration() {
                 fontFamily: "'Playfair Display', serif",
                 fontSize: "clamp(1.75rem, 3vw, 2.5rem)",
                 fontWeight: 700,
-                color: "white",
+                color: "var(--white)",
                 lineHeight: 1.2,
                 marginBottom: "1rem",
               }}
@@ -68,7 +68,7 @@ export default function LeadGeneration() {
                 fontFamily: "'Barlow', sans-serif",
                 fontSize: "1rem",
                 fontWeight: 300,
-                color: "rgba(255,255,255,0.75)",
+                color: "color-mix(in srgb, var(--white) 75%, transparent)",
                 lineHeight: 1.8,
                 marginBottom: "2rem",
                 maxWidth: "28rem",
@@ -94,7 +94,7 @@ export default function LeadGeneration() {
                       fontFamily: "'Barlow', sans-serif",
                       fontSize: "0.9375rem",
                       fontWeight: 300,
-                      color: "rgba(255,255,255,0.7)",
+                      color: "color-mix(in srgb, var(--white) 70%, transparent)",
                     }}
                   >
                     {benefit}
@@ -107,10 +107,10 @@ export default function LeadGeneration() {
           {/* Right: Email Capture Form */}
           <div
             style={{
-              backgroundColor: "rgba(255,255,255,0.05)",
+              backgroundColor: "color-mix(in srgb, var(--white) 5%, transparent)",
               padding: "2.5rem",
               borderRadius: "0.65rem",
-              border: "1px solid rgba(255,255,255,0.1)",
+              border: "1px solid color-mix(in srgb, var(--white) 10%, transparent)",
               backdropFilter: "blur(10px)",
             }}
           >
@@ -145,19 +145,19 @@ export default function LeadGeneration() {
                         fontFamily: "'Barlow', sans-serif",
                         fontSize: "0.9375rem",
                         fontWeight: 300,
-                        backgroundColor: "rgba(255,255,255,0.08)",
-                        border: "1px solid rgba(255,255,255,0.15)",
+                        backgroundColor: "color-mix(in srgb, var(--white) 8%, transparent)",
+                        border: "1px solid color-mix(in srgb, var(--white) 15%, transparent)",
                         borderRadius: "0.5rem",
-                        color: "white",
+                        color: "var(--white)",
                         transition: "all 0.2s",
                       }}
                       onFocus={(e) => {
-                        e.currentTarget.style.backgroundColor = "rgba(255,255,255,0.12)";
-                        e.currentTarget.style.borderColor = "rgba(255,255,255,0.25)";
+                        e.currentTarget.style.backgroundColor = "color-mix(in srgb, var(--white) 12%, transparent)";
+                        e.currentTarget.style.borderColor = "color-mix(in srgb, var(--white) 25%, transparent)";
                       }}
                       onBlur={(e) => {
-                        e.currentTarget.style.backgroundColor = "rgba(255,255,255,0.08)";
-                        e.currentTarget.style.borderColor = "rgba(255,255,255,0.15)";
+                        e.currentTarget.style.backgroundColor = "color-mix(in srgb, var(--white) 8%, transparent)";
+                        e.currentTarget.style.borderColor = "color-mix(in srgb, var(--white) 15%, transparent)";
                       }}
                     />
                   </div>
@@ -176,19 +176,19 @@ export default function LeadGeneration() {
                         fontFamily: "'Barlow', sans-serif",
                         fontSize: "0.9375rem",
                         fontWeight: 300,
-                        backgroundColor: "rgba(255,255,255,0.08)",
-                        border: "1px solid rgba(255,255,255,0.15)",
+                        backgroundColor: "color-mix(in srgb, var(--white) 8%, transparent)",
+                        border: "1px solid color-mix(in srgb, var(--white) 15%, transparent)",
                         borderRadius: "0.5rem",
-                        color: "white",
+                        color: "var(--white)",
                         transition: "all 0.2s",
                       }}
                       onFocus={(e) => {
-                        e.currentTarget.style.backgroundColor = "rgba(255,255,255,0.12)";
-                        e.currentTarget.style.borderColor = "rgba(255,255,255,0.25)";
+                        e.currentTarget.style.backgroundColor = "color-mix(in srgb, var(--white) 12%, transparent)";
+                        e.currentTarget.style.borderColor = "color-mix(in srgb, var(--white) 25%, transparent)";
                       }}
                       onBlur={(e) => {
-                        e.currentTarget.style.backgroundColor = "rgba(255,255,255,0.08)";
-                        e.currentTarget.style.borderColor = "rgba(255,255,255,0.15)";
+                        e.currentTarget.style.backgroundColor = "color-mix(in srgb, var(--white) 8%, transparent)";
+                        e.currentTarget.style.borderColor = "color-mix(in srgb, var(--white) 15%, transparent)";
                       }}
                     />
                   </div>
@@ -198,8 +198,8 @@ export default function LeadGeneration() {
                     <div
                       style={{
                         padding: "0.75rem",
-                        backgroundColor: "rgba(220, 38, 38, 0.1)",
-                        border: "1px solid rgba(220, 38, 38, 0.3)",
+                        backgroundColor: "color-mix(in srgb, var(--red-600) 10%, transparent)",
+                        border: "1px solid color-mix(in srgb, var(--red-600) 30%, transparent)",
                         borderRadius: "0.5rem",
                         marginBottom: "1rem",
                       }}
@@ -228,7 +228,7 @@ export default function LeadGeneration() {
                       letterSpacing: "0.12em",
                       textTransform: "uppercase",
                       backgroundColor: submitMutation.isPending ? "var(--accent-blue-70)" : "var(--accent-blue)",
-                      color: "white",
+                      color: "var(--white)",
                       border: "none",
                       borderRadius: "0.5rem",
                       cursor: submitMutation.isPending ? "not-allowed" : "pointer",
@@ -260,8 +260,8 @@ export default function LeadGeneration() {
                             width: "14px",
                             height: "14px",
                             borderRadius: "50%",
-                            border: "2px solid rgba(255,255,255,0.3)",
-                            borderTopColor: "white",
+                            border: "2px solid color-mix(in srgb, var(--white) 30%, transparent)",
+                            borderTopColor: "var(--white)",
                             animation: "spin 0.8s linear infinite",
                           }}
                         />
@@ -281,7 +281,7 @@ export default function LeadGeneration() {
                     fontFamily: "'Barlow', sans-serif",
                     fontSize: "0.75rem",
                     fontWeight: 300,
-                    color: "rgba(255,255,255,0.4)",
+                    color: "color-mix(in srgb, var(--white) 40%, transparent)",
                     marginTop: "1rem",
                     textAlign: "center",
                   }}
@@ -299,7 +299,7 @@ export default function LeadGeneration() {
                     fontFamily: "'Playfair Display', serif",
                     fontSize: "1.25rem",
                     fontWeight: 700,
-                    color: "white",
+                    color: "var(--white)",
                     marginBottom: "0.5rem",
                   }}
                 >
@@ -310,7 +310,7 @@ export default function LeadGeneration() {
                     fontFamily: "'Barlow', sans-serif",
                     fontSize: "0.9375rem",
                     fontWeight: 300,
-                    color: "rgba(255,255,255,0.7)",
+                    color: "color-mix(in srgb, var(--white) 70%, transparent)",
                   }}
                 >
                   Check your email for the Strategy Framework.

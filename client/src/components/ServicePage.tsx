@@ -34,7 +34,7 @@ const bodyText: React.CSSProperties = {
   fontFamily: "'Barlow', sans-serif",
   fontSize: "1rem",
   fontWeight: 300,
-  color: "oklch(0.4 0.05 264)",
+  color: "var(--ink-600)",
   lineHeight: 1.8,
   marginBottom: "1rem",
 };
@@ -43,7 +43,7 @@ const sectionHeading: React.CSSProperties = {
   fontFamily: "'Playfair Display', serif",
   fontSize: "clamp(1.75rem, 3vw, 2.5rem)",
   fontWeight: 700,
-  color: "oklch(0.245 0.072 264)",
+  color: "var(--navy-800)",
   lineHeight: 1.2,
   marginBottom: "2.5rem",
 };
@@ -86,15 +86,15 @@ export default function ServicePage({
   related,
 }: ServicePageProps) {
   return (
-    <div className="min-h-screen" style={{ backgroundColor: "oklch(0.975 0.006 85)" }}>
+    <div className="min-h-screen" style={{ backgroundColor: "var(--offwhite)" }}>
       <a
         href="#main"
         className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:px-5 focus:py-3 focus:text-sm focus:font-semibold"
         style={{
           fontFamily: "'Barlow', sans-serif",
-          backgroundColor: "white",
-          color: "oklch(0.245 0.072 264)",
-          boxShadow: "0 4px 16px rgba(0,0,0,0.25)",
+          backgroundColor: "var(--white)",
+          color: "var(--navy-800)",
+          boxShadow: "0 4px 16px color-mix(in srgb, var(--black) 25%, transparent)",
         }}
       >
         Skip to content
@@ -117,7 +117,7 @@ export default function ServicePage({
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(135deg, rgba(26,43,94,0.97) 0%, rgba(26,43,94,0.92) 55%, rgba(26,43,94,0.82) 100%)",
+                "linear-gradient(135deg, color-mix(in srgb, var(--navy-700) 97%, transparent) 0%, color-mix(in srgb, var(--navy-700) 92%, transparent) 55%, color-mix(in srgb, var(--navy-700) 82%, transparent) 100%)",
             }}
           />
           <div className="container relative z-10">
@@ -132,10 +132,10 @@ export default function ServicePage({
                 textTransform: "uppercase",
               }}
             >
-              <a href="/" style={{ color: "rgba(255,255,255,0.55)", textDecoration: "none" }}>
+              <a href="/" style={{ color: "color-mix(in srgb, var(--white) 55%, transparent)", textDecoration: "none" }}>
                 Home
               </a>
-              <span aria-hidden="true" style={{ color: "rgba(255,255,255,0.3)" }}>
+              <span aria-hidden="true" style={{ color: "color-mix(in srgb, var(--white) 30%, transparent)" }}>
                 /
               </span>
               <span style={{ color: "var(--accent-blue-bright)" }}>{eyebrow}</span>
@@ -165,7 +165,7 @@ export default function ServicePage({
                 fontFamily: "'Barlow', sans-serif",
                 fontSize: "1.0625rem",
                 fontWeight: 300,
-                color: "rgba(255,255,255,0.72)",
+                color: "color-mix(in srgb, var(--white) 72%, transparent)",
                 lineHeight: 1.8,
                 marginBottom: "2.5rem",
               }}
@@ -215,9 +215,9 @@ export default function ServicePage({
                   <div
                     className="p-8 h-full"
                     style={{
-                      backgroundColor: "white",
+                      backgroundColor: "var(--white)",
                       borderTop: "3px solid var(--accent-blue)",
-                      boxShadow: "0 2px 12px rgba(26,43,94,0.06)",
+                      boxShadow: "0 2px 12px color-mix(in srgb, var(--navy-700) 6%, transparent)",
                     }}
                   >
                     <h3
@@ -227,7 +227,7 @@ export default function ServicePage({
                         fontSize: "0.95rem",
                         letterSpacing: "0.08em",
                         textTransform: "uppercase",
-                        color: "oklch(0.245 0.072 264)",
+                        color: "var(--navy-800)",
                         marginBottom: "0.75rem",
                       }}
                     >
@@ -258,14 +258,14 @@ export default function ServicePage({
                   <div className="h-full">
                     <div
                       className="w-11 h-11 flex items-center justify-center mb-5"
-                      style={{ backgroundColor: "oklch(0.245 0.072 264)" }}
+                      style={{ backgroundColor: "var(--navy-800)" }}
                     >
                       <span
                         style={{
                           fontFamily: "'Playfair Display', serif",
                           fontSize: "1rem",
                           fontWeight: 700,
-                          color: "white",
+                          color: "var(--white)",
                         }}
                       >
                         {String(i + 1).padStart(2, "0")}
@@ -278,7 +278,7 @@ export default function ServicePage({
                         fontSize: "0.95rem",
                         letterSpacing: "0.08em",
                         textTransform: "uppercase",
-                        color: "oklch(0.245 0.072 264)",
+                        color: "var(--navy-800)",
                         marginBottom: "0.75rem",
                       }}
                     >
@@ -298,7 +298,7 @@ export default function ServicePage({
             <Reveal>
               <div
                 className="flex flex-wrap gap-10 justify-center p-10"
-                style={{ backgroundColor: "oklch(0.245 0.072 264)" }}
+                style={{ backgroundColor: "var(--navy-800)" }}
               >
                 {proof.map((point) => (
                   <div key={point.label} className="text-center">
@@ -307,7 +307,7 @@ export default function ServicePage({
                         fontFamily: "'Playfair Display', serif",
                         fontSize: "1.9rem",
                         fontWeight: 700,
-                        color: "white",
+                        color: "var(--white)",
                         lineHeight: 1,
                       }}
                     >
@@ -320,7 +320,7 @@ export default function ServicePage({
                         fontWeight: 400,
                         letterSpacing: "0.1em",
                         textTransform: "uppercase",
-                        color: "rgba(255,255,255,0.5)",
+                        color: "color-mix(in srgb, var(--white) 50%, transparent)",
                         marginTop: "0.45rem",
                       }}
                     >
@@ -351,8 +351,8 @@ export default function ServicePage({
                     href={link.href}
                     className="card-hover block p-8 h-full group"
                     style={{
-                      backgroundColor: "white",
-                      border: "1px solid rgba(26,43,94,0.1)",
+                      backgroundColor: "var(--white)",
+                      border: "1px solid color-mix(in srgb, var(--navy-700) 10%, transparent)",
                       textDecoration: "none",
                     }}
                   >
@@ -361,7 +361,7 @@ export default function ServicePage({
                         fontFamily: "'Playfair Display', serif",
                         fontSize: "1.25rem",
                         fontWeight: 700,
-                        color: "oklch(0.245 0.072 264)",
+                        color: "var(--navy-800)",
                         marginBottom: "0.6rem",
                       }}
                     >
@@ -390,7 +390,7 @@ export default function ServicePage({
         </section>
 
         {/* CTA */}
-        <section className="py-20 lg:py-24" style={{ backgroundColor: "oklch(0.18 0.065 264)" }}>
+        <section className="py-20 lg:py-24" style={{ backgroundColor: "var(--navy-900)" }}>
           <div className="container">
             <div className="max-w-2xl">
               <h2
@@ -398,7 +398,7 @@ export default function ServicePage({
                   fontFamily: "'Playfair Display', serif",
                   fontSize: "clamp(1.75rem, 3vw, 2.5rem)",
                   fontWeight: 700,
-                  color: "white",
+                  color: "var(--white)",
                   lineHeight: 1.2,
                   marginBottom: "1rem",
                 }}
@@ -410,7 +410,7 @@ export default function ServicePage({
                   fontFamily: "'Barlow', sans-serif",
                   fontSize: "1rem",
                   fontWeight: 300,
-                  color: "rgba(255,255,255,0.65)",
+                  color: "color-mix(in srgb, var(--white) 65%, transparent)",
                   lineHeight: 1.8,
                   marginBottom: "2rem",
                 }}
@@ -429,7 +429,7 @@ export default function ServicePage({
                     fontFamily: "'Barlow', sans-serif",
                     fontSize: "0.9rem",
                     fontWeight: 300,
-                    color: "rgba(255,255,255,0.7)",
+                    color: "color-mix(in srgb, var(--white) 70%, transparent)",
                     textDecoration: "underline",
                     textUnderlineOffset: "3px",
                   }}

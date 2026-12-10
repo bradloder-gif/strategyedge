@@ -11,6 +11,7 @@ export default function CorporateStrategy() {
         "Engagements range from a four-week review ahead of a board planning cycle to building the portfolio, operating model and measures that keep the strategy in use after the paper is signed.",
       ]}
       scenariosHeading="Where this fits"
+      scenariosJumpLabel="What this covers"
       scenarios={[
         {
           title: "The direction is unclear",

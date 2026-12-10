@@ -11,6 +11,7 @@ export default function BusinessTransformation() {
         "StrategyEdge works inside the programme, alongside the executive team, from the diagnostic through to the point where the new operating model runs without external support.",
       ]}
       scenariosHeading="Where this fits"
+      scenariosJumpLabel="What this covers"
       scenarios={[
         {
           title: "The cost base is out of step",

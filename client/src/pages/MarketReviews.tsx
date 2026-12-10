@@ -11,6 +11,7 @@ export default function MarketReviews() {
         "Engagements are usually short — a few weeks, sometimes less — and the output is written for the people who sign, not just for the file.",
       ]}
       scenariosHeading="Where this fits"
+      scenariosJumpLabel="What this covers"
       scenarios={[
         {
           title: "Ahead of a bid",

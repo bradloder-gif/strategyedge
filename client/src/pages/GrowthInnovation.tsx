@@ -11,6 +11,7 @@ export default function GrowthInnovation() {
         "StrategyEdge works from the customer and the economics outward — which segments, which channels, what has to be built, and what the organisation should partner for rather than own.",
       ]}
       scenariosHeading="Where this fits"
+      scenariosJumpLabel="What this covers"
       scenarios={[
         {
           title: "Core growth has flattened",

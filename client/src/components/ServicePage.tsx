@@ -20,6 +20,7 @@ export type ServicePageProps = {
   lede: string;
   intro: string[];
   scenariosHeading?: string;
+  scenariosJumpLabel?: string;
   scenarios: Card[];
   stepsHeading?: string;
   steps: Step[];
@@ -79,6 +80,7 @@ export default function ServicePage({
   lede,
   intro,
   scenariosHeading = "Where this fits",
+  scenariosJumpLabel,
   scenarios,
   stepsHeading = "How an engagement runs",
   steps,
@@ -179,7 +181,7 @@ export default function ServicePage({
                 <ArrowRight size={16} />
               </a>
               <a href="#where-this-fits" className="btn-outline-white" style={{ textDecoration: "none" }}>
-                <span>{scenariosHeading}</span>
+                <span>{scenariosJumpLabel ?? scenariosHeading}</span>
               </a>
             </div>
           </div>

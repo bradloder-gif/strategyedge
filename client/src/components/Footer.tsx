@@ -93,6 +93,10 @@ export default function Footer() {
               {[
                 { label: "About", href: "#about" },
                 { label: "Services", href: "#services" },
+                { label: "Corporate Strategy", href: "/corporate-strategy/" },
+                { label: "Market Reviews & Due Diligence", href: "/market-reviews-due-diligence/" },
+                { label: "Business Transformation", href: "/business-transformation/" },
+                { label: "Growth & Innovation", href: "/growth-innovation/" },
                 { label: "Interim Advisory", href: "/interim-executive-advisory/" },
                 { label: "M&A Advisory", href: "/mergers-acquisitions/" },
                 { label: "Profile", href: "#profile" },

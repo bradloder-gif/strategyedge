@@ -25,7 +25,7 @@ const services: Service[] = [
   {
     icon: GitMerge,
     title: "Mergers & Acquisitions",
-    body: "End-to-end M&A support including target identification, due diligence, deal structuring, and post-acquisition integration. 40+ transactions delivered.",
+    body: "End-to-end M&A support including target identification, due diligence, deal structuring, and post-acquisition integration. 50+ acquisitions delivered.",
     link: { label: "M&A advisory & integration", href: "/mergers-acquisitions/" },
   },
   {

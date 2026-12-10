@@ -81,6 +81,98 @@ const pages = [
       breadcrumb("M&A Advisory & Integration", `${SITE}/mergers-acquisitions/`),
     ],
   },
+  {
+    path: "/corporate-strategy",
+    out: "corporate-strategy/index.html",
+    title: "Corporate Strategy & Advisory | StrategyEdge",
+    description:
+      "Corporate strategy development and review for CEOs and boards: where to compete, what to fund and what to stop. Independent advisory in Sydney.",
+    canonical: `${SITE}/corporate-strategy/`,
+    schema: [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": `${SITE}/corporate-strategy/#service`,
+        name: "Corporate Strategy",
+        serviceType: "Corporate strategy development and review",
+        description:
+          "Strategy development and review for CEOs, boards and executive teams, from a four-week review to the portfolio and operating model that keep it in use.",
+        provider: { "@id": `${SITE}/#organization` },
+        areaServed: AREA_SERVED,
+        url: `${SITE}/corporate-strategy/`,
+      },
+      breadcrumb("Corporate Strategy", `${SITE}/corporate-strategy/`),
+    ],
+  },
+  {
+    path: "/market-reviews-due-diligence",
+    out: "market-reviews-due-diligence/index.html",
+    title: "Market Reviews & Commercial Due Diligence | StrategyEdge",
+    description:
+      "Market reviews and commercial due diligence for corporate and private equity clients, written to a decision and delivered to the deal timeline.",
+    canonical: `${SITE}/market-reviews-due-diligence/`,
+    schema: [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": `${SITE}/market-reviews-due-diligence/#service`,
+        name: "Market Reviews and Due Diligence",
+        serviceType: "Market review and commercial due diligence",
+        description:
+          "Market reviews and commercial due diligence for corporate and private equity clients, testing customers, competitors, pricing and unit economics.",
+        provider: { "@id": `${SITE}/#organization` },
+        areaServed: AREA_SERVED,
+        url: `${SITE}/market-reviews-due-diligence/`,
+      },
+      breadcrumb("Market Reviews & Due Diligence", `${SITE}/market-reviews-due-diligence/`),
+    ],
+  },
+  {
+    path: "/business-transformation",
+    out: "business-transformation/index.html",
+    title: "Business Transformation & Programme Delivery | StrategyEdge",
+    description:
+      "Transformation programme design and delivery for organisations changing cost, capability or operating model, with someone accountable for the numbers.",
+    canonical: `${SITE}/business-transformation/`,
+    schema: [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": `${SITE}/business-transformation/#service`,
+        name: "Business Transformation",
+        serviceType: "Transformation programme design and delivery",
+        description:
+          "Programme design and delivery for organisations that need to change cost, capability or operating model, from diagnostic to delivery.",
+        provider: { "@id": `${SITE}/#organization` },
+        areaServed: AREA_SERVED,
+        url: `${SITE}/business-transformation/`,
+      },
+      breadcrumb("Business Transformation", `${SITE}/business-transformation/`),
+    ],
+  },
+  {
+    path: "/growth-innovation",
+    out: "growth-innovation/index.html",
+    title: "Growth Strategy & Market Entry | StrategyEdge",
+    description:
+      "Growth strategy, new market entry and strategic partnerships for organisations that need a next source of revenue and a credible path to it.",
+    canonical: `${SITE}/growth-innovation/`,
+    schema: [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "@id": `${SITE}/growth-innovation/#service`,
+        name: "Growth and Innovation",
+        serviceType: "Growth strategy, market entry and partnerships",
+        description:
+          "Growth strategy, new market entry and strategic partnerships, tested against customer demand, economics and organisational capability.",
+        provider: { "@id": `${SITE}/#organization` },
+        areaServed: AREA_SERVED,
+        url: `${SITE}/growth-innovation/`,
+      },
+      breadcrumb("Growth & Innovation", `${SITE}/growth-innovation/`),
+    ],
+  },
 ];
 
 const template = fs.readFileSync(indexPath, "utf-8");

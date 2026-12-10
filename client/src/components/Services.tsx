@@ -20,6 +20,7 @@ const services: Service[] = [
     icon: BarChart2,
     title: "Corporate Strategy",
     body: "Developing and refining corporate strategy, identifying growth opportunities, and defining the strategic direction for organisations at critical inflection points.",
+    link: { label: "Corporate strategy", href: "/corporate-strategy/" },
   },
   {
     icon: GitMerge,
@@ -31,16 +32,19 @@ const services: Service[] = [
     icon: Search,
     title: "Market Reviews & Due Diligence",
     body: "Rigorous market analysis and commercial due diligence for private equity and corporate clients, delivering critical insights under demanding timelines.",
+    link: { label: "Market reviews & due diligence", href: "/market-reviews-due-diligence/" },
   },
   {
     icon: Zap,
     title: "Business Transformation",
     body: "Designing and implementing transformation programmes that create and capture new sources of value, overcoming legacy structures, processes, and cultures.",
+    link: { label: "Business transformation", href: "/business-transformation/" },
   },
   {
     icon: Globe,
     title: "Growth & Innovation",
     body: "Identifying and pursuing growth opportunities through innovation, new market entry, and strategic partnerships across domestic and international markets.",
+    link: { label: "Growth & innovation", href: "/growth-innovation/" },
   },
   {
     icon: Shield,

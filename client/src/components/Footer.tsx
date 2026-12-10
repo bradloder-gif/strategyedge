@@ -105,15 +105,22 @@ export default function Footer() {
                 { label: "Privacy", href: "#privacy" },
               ].map((link) => (
                 <li key={link.href}>
-                  <button
-                    onClick={() => scrollTo(link.href)}
+                  <a
+                    href={link.href}
+                    onClick={(e) => {
+                      // Hash links scroll on the home page and go home from a service page.
+                      if (link.href.startsWith("#")) {
+                        e.preventDefault();
+                        scrollTo(link.href);
+                      }
+                    }}
                     style={{
-                      background: "none",
-                      border: "none",
+                      display: "inline-block",
                       fontFamily: "'Barlow', sans-serif",
                       fontSize: "0.875rem",
                       fontWeight: 300,
                       color: "color-mix(in srgb, var(--white) 50%, transparent)",
+                      textDecoration: "none",
                       cursor: "pointer",
                       padding: 0,
                       transition: "color 0.2s",
@@ -122,7 +129,7 @@ export default function Footer() {
                     onMouseLeave={(e) => (e.currentTarget.style.color = "color-mix(in srgb, var(--white) 50%, transparent)")}
                   >
                     {link.label}
-                  </button>
+                  </a>
                 </li>
               ))}
             </ul>

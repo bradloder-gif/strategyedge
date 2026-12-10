@@ -178,12 +178,7 @@ export default function ProjectImpact() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
-          style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(500px, 1fr))",
-            gap: "2rem",
-            marginBottom: "2rem",
-          }}
+          className="impact-grid"
         >
           {caseStudies.map((study) => (
             <motion.div
@@ -221,7 +216,7 @@ export default function ProjectImpact() {
                 >
                   {study.icon}
                 </div>
-                <div>
+                <div style={{ minWidth: 0 }}>
                   <p
                     style={{
                       fontSize: "0.7rem",
@@ -241,6 +236,7 @@ export default function ProjectImpact() {
                       fontWeight: 700,
                       color: "var(--white)",
                       lineHeight: 1.2,
+                      overflowWrap: "break-word",
                     }}
                   >
                     {study.title}
@@ -249,7 +245,7 @@ export default function ProjectImpact() {
               </div>
 
               {/* Card Body */}
-              <div style={{ padding: "2rem", display: "grid", gridTemplateColumns: "1fr 1fr", gap: "2rem" }}>
+              <div className="impact-card-body">
                 {/* Left: Challenge & Solution */}
                 <div>
                   <div style={{ marginBottom: "2rem" }}>

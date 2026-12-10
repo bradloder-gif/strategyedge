@@ -287,6 +287,30 @@
     box-shadow: 0 20px 40px rgba(26, 43, 94, 0.15);
   }
 
+  /* Case-study grid. The card minimum never exceeds the room on screen, so the
+     section cannot make the page wider than the phone. Above 500px of space
+     the result is the same as a plain 500px minimum. */
+  .impact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(500px, 100%), 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .impact-card-body {
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  /* Challenge/solution and results sit side by side only while there is room. */
+  @media (max-width: 640px) {
+    .impact-card-body {
+      grid-template-columns: 1fr;
+    }
+  }
+
   /* Scroll animation base states
      Gated on html.js so the prerendered copy stays visible without JavaScript. */
   .fade-up {
